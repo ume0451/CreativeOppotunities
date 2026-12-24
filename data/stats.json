@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-24T16:04:23+00:00",
+  "updated_at": "2026-12-24T16:20:45+00:00",
   "materials": 38,
   "by_status": {
     "error": 10,
-    "ready": 11,
+    "publishing": 1,
+    "ready": 10,
     "rejected": 17
   },
   "events": {
@@ -17,11 +18,12 @@
     "AI:draft": 24,
     "validation:ok": 18,
     "verification:ready": 11,
-    "filter:rejected": 17
+    "filter:rejected": 17,
+    "moderation:approved": 1
   },
   "drafts_created": 24,
   "published": 0,
   "rejected": 17,
-  "pending_review": 11,
+  "pending_review": 10,
   "published_links": []
 }

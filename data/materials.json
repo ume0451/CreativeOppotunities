@@ -14,9 +14,9 @@
     "name": "D&AD New Blood",
     "url": "https://www.dandad.org/awards/new-blood-awards",
     "discovery": "seed",
-    "status": "ready",
+    "status": "publishing",
     "attempts": 2,
-    "checked_at": "2026-12-24T15:31:07+00:00",
+    "checked_at": "2026-12-24T16:20:45+00:00",
     "source_hash": "74d0118d7348224f4d97499ac744c8cd9db06cb82ff0e42af62eeace9238cdfd",
     "source_final_url": "https://www.dandad.org/awards/new-blood-awards",
     "reason": "",
@@ -48,7 +48,8 @@
       "stage": "assistant_review",
       "notes": "Исправлен статус: брифы доступны, прием готовых работ начнется в конце января. Уточнен редакционный формат.",
       "approval": "awaiting_human_editor"
-    }
+    },
+    "approved_at": "2026-12-24T16:20:45+00:00"
   },
   {
     "id": "f53588c870",
@@ -763,4 +764,3 @@
     "reason": "Не найдено точное подтверждение: format"
   }
 ]
-
