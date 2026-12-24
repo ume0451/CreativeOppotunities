@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:22:59+00:00",
+  "updated_at": "2026-12-24T15:27:27+00:00",
   "materials": 17,
   "by_status": {
     "error": 17
@@ -9,7 +9,9 @@
     "discovery:error": 2,
     "fetch:started": 17,
     "pipeline:error": 17,
-    "fetch:ok": 12
+    "fetch:ok": 12,
+    "check:ok": 1,
+    "audience:ok": 1
   },
   "drafts_created": 0,
   "published": 0,
