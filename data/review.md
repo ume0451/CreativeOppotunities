@@ -1,39 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:21:37+00:00
+Обновлено: 2026-12-24T16:21:40+00:00
 
-Готово к модерации: 1. Опубликовано: 10. Отбраковано: 17.
+Готово к модерации: 0. Опубликовано: 10. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## 6cd0293b10 · 2027 Expedite Design Challenge
-
-Источник: https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/
-
-COMPETITION
-2027 Expedite Design Challenge
-
-Бесплатный международный челлендж Siemens для студентов. Design Track — командная разработка устойчивого продукта или процесса; Skills Track — индивидуальные учебные активности в своем темпе.
-
-Кому: Студенты из разных дисциплин и стран. Команды Design Track — от 3 до 8 человек; минимум один участник команды также проходит Skills Track.
-Формат: Первые два раунда и глобальный финал Design Track — онлайн; финалистам предусмотрено обучение у Siemens. Skills Track проходит индивидуально.
-Стоимость / оплата: Бесплатно
-Дедлайн: 2027-01-28 · 28 января 2027, 12:00 EST / 18:00 CET — первый раунд Design Track. В Skills Track можно вступить до конца мая 2027.
-Статус: Прием открыт
-
-Для портфолио: Команды второго раунда получают ПО Siemens и менторскую поддержку; в Skills Track можно развивать навыки и получать сертификаты.
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/
-
-**Короткие фрагменты подтверждения:**
-- title: The 2027 Expedite Design Challenge Is Live
-- summary: Siemens is challenging students worldwide to use design, emerging technologies
-- eligibility: It is open to students from every discipline
-- format: hybrid by design: the first two rounds are fully online
-- cost: is free to enter
-- deadline: Thursday 28 January 2027
-- availability: Registration is open now
 
 ## Отклоненные и проблемные материалы
 
@@ -60,6 +31,7 @@ COMPETITION
 - dbc969f163 · error · Gemini: HTTP 503 · https://claymire.org/competitions/designing-the-stall/
 - 6a1fcb2f18 · rejected · ИИ-верификация: ['В черновике указано, что стипендии доступны студентам первого курса магистратуры, однако в источнике для всех трех видов стипендий (TDC, Ade Hogue, Beatrice W · https://tdc.org/scholarship/
 - 59f7d527e1 · rejected · ИИ-верификация: ['В черновике указано, что участниками могут быть индивидуальные участники или команды до 30 лет включительно, однако источник уточняет, что для команд требован · https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/
+- 6cd0293b10 · publishing ·  · https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/
 - 1891bf7a11 · rejected · ИИ-верификация: ['Дедлайн для участников указан неверно: основной дедлайн для сдачи работы на официальный сайт GGJ — 2027-01-31 17:00 GMT, а не 18:00 GMT.'] · https://itch.io/jam/dtj-ggj-2027
 - be00f7db36 · rejected · Не найдено точное подтверждение: summary · https://itch.io/jam/iguwinterjam2027
 - bb1dcf563e · rejected · ИИ-верификация: ['Неверно указан дедлайн: в черновике 2027-01-10, однако в источнике указано, что джем проходит с 1 по 16 января, а дедлайн подачи работ 10 января, при этом гол · https://itch.io/jam/gamevision-20271-
