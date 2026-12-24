@@ -206,9 +206,9 @@
     "name": "Lago Lago",
     "url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
     "discovery": "seed",
-    "status": "ready",
+    "status": "publishing",
     "attempts": 2,
-    "checked_at": "2026-12-24T15:33:31+00:00",
+    "checked_at": "2026-12-24T16:21:06+00:00",
     "source_hash": "1b61af064ad68ee5d9f18f6968f86600ae57ce6cd1bc865dd1a10ad160b473a5",
     "source_final_url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
     "reason": "",
@@ -240,7 +240,8 @@
       "stage": "assistant_review",
       "notes": "Уточнено, что финансирование и реализация относятся к выбранному проекту; сохранено требование двух реализованных работ.",
       "approval": "awaiting_human_editor"
-    }
+    },
+    "approved_at": "2026-12-24T16:21:06+00:00"
   },
   {
     "id": "c29b435a0e",
