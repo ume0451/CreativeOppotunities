@@ -1,1 +1,196 @@
-[]
+[
+  {
+    "id": "0f7ec6a7b8",
+    "name": "iF Design",
+    "url": "https://ifdesign.com/en/if-design-student-award",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:17+00:00",
+    "reason": "Источник: HTTP 403"
+  },
+  {
+    "id": "28f484c89b",
+    "name": "D&AD New Blood",
+    "url": "https://www.dandad.org/awards/new-blood-awards",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:19+00:00",
+    "source_hash": "74d0118d7348224f4d97499ac744c8cd9db06cb82ff0e42af62eeace9238cdfd",
+    "source_final_url": "https://www.dandad.org/awards/new-blood-awards",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "f53588c870",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/object/",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:22+00:00",
+    "source_hash": "569a701c55e1deeee5bc9c27b017fb5dfb8f12974e81c5a5f54da01449558aba",
+    "source_final_url": "https://claymire.org/competitions/object/",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "b84cfe739c",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2027-illustration",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:24+00:00",
+    "source_hash": "d4f73d54b919b782c828326a93c3c6fd32060905e0db325803b94cd130399baa",
+    "source_final_url": "https://www.commarts.com/competition/2027-illustration",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "96c72c8f26",
+    "name": "C-IDEA Design Award",
+    "url": "https://cidea-union.com/2027-call-for-entries/",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:27+00:00",
+    "source_hash": "22c41ae2ae5b89dafff137f491909b9feb629a7975ed4d840ce4a6683701bb68",
+    "source_final_url": "https://cidea-union.com/2027-call-for-entries/",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "6d21cbdabf",
+    "name": "Galeria Miejska Arsenał",
+    "url": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:29+00:00",
+    "source_hash": "f40c733f658a835ad8a80fb917efef181a799992f0976c6b51c7563ef00773bc",
+    "source_final_url": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "d4873c706d",
+    "name": "Lago Lago",
+    "url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:33+00:00",
+    "source_hash": "1b61af064ad68ee5d9f18f6968f86600ae57ce6cd1bc865dd1a10ad160b473a5",
+    "source_final_url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "c29b435a0e",
+    "name": "Designers Play Sustain",
+    "url": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:35+00:00",
+    "source_hash": "6e559c521d839437e829bbccecd27cf85edb88544d7ad20ffe781bd6eb24c491",
+    "source_final_url": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "024ec6ed05",
+    "name": "Global Game Jam",
+    "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:38+00:00",
+    "reason": "Источник: HTTP 403"
+  },
+  {
+    "id": "8b00a08b04",
+    "name": "Stripe Careers",
+    "url": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:40+00:00",
+    "source_hash": "f22bd3b1f36627a25e714661548c14320dabf2283438e8a5bca963ad9c076077",
+    "source_final_url": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "1c531a317a",
+    "name": "Bugaboo Careers",
+    "url": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:42+00:00",
+    "source_hash": "19dc342fe080b92973184626500ba98feeeb010df898181e6c121264254f79da",
+    "source_final_url": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "35edbc012d",
+    "name": "Amazon Jobs",
+    "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:46+00:00",
+    "reason": "Переадресация на другой домен"
+  },
+  {
+    "id": "3aa028fffc",
+    "name": "Addepar Careers",
+    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:48+00:00",
+    "source_hash": "35c01f91f4e20ea811b75d65e11261939307fcd061e7bdb11691e44f1049a976",
+    "source_final_url": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "e1222fce0f",
+    "name": "SAIC Design Challenge",
+    "url": "https://www.saicdesignchallenge.com/opportunities",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:50+00:00",
+    "source_hash": "80fa37d015ceb6d67c20ddd30231d8e1f6ad6f918b7714a1d9ee861dffbba24a",
+    "source_final_url": "https://www.saicdesignchallenge.com/opportunities",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "9d893acac1",
+    "name": "ArchDaily Student Project Awards",
+    "url": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:53+00:00",
+    "source_hash": "43ee38d290309e888a2df0cbba7cab841af2dc7d7d61c2eb389d8fd797f3c45c",
+    "source_final_url": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "reason": "Gemini: HTTP 404"
+  },
+  {
+    "id": "4ee4e8cee2",
+    "name": "Amazon Jobs",
+    "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:56+00:00",
+    "reason": "Переадресация на другой домен"
+  },
+  {
+    "id": "9d205953a2",
+    "name": "Accenture Careers",
+    "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:22:58+00:00",
+    "reason": "Источник: HTTP 429"
+  }
+]

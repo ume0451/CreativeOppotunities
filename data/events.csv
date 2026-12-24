@@ -1,0 +1,53 @@
+﻿time,stage,status,id,source,detail
+2026-12-24T15:22:16+00:00,discovery,ok,,https://www.commarts.com/competitions,Новых ссылок: 5
+2026-12-24T15:22:16+00:00,discovery,error,,https://globalgamejam.org/news,Источник: HTTP 403
+2026-12-24T15:22:17+00:00,discovery,ok,,https://cidea-union.com/,Новых ссылок: 0
+2026-12-24T15:22:17+00:00,discovery,error,,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-24T15:22:17+00:00,discovery,ok,,https://claymire.org/competitions/,Новых ссылок: 5
+2026-12-24T15:22:17+00:00,discovery,ok,,https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true,Новых вакансий: 0
+2026-12-24T15:22:17+00:00,fetch,started,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,
+2026-12-24T15:22:17+00:00,pipeline,error,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-24T15:22:19+00:00,fetch,started,28f484c89b,https://www.dandad.org/awards/new-blood-awards,
+2026-12-24T15:22:20+00:00,fetch,ok,28f484c89b,https://www.dandad.org/awards/new-blood-awards,
+2026-12-24T15:22:20+00:00,pipeline,error,28f484c89b,https://www.dandad.org/awards/new-blood-awards,Gemini: HTTP 404
+2026-12-24T15:22:22+00:00,fetch,started,f53588c870,https://claymire.org/competitions/object/,
+2026-12-24T15:22:22+00:00,fetch,ok,f53588c870,https://claymire.org/competitions/object/,
+2026-12-24T15:22:22+00:00,pipeline,error,f53588c870,https://claymire.org/competitions/object/,Gemini: HTTP 404
+2026-12-24T15:22:24+00:00,fetch,started,b84cfe739c,https://www.commarts.com/competition/2027-illustration,
+2026-12-24T15:22:25+00:00,fetch,ok,b84cfe739c,https://www.commarts.com/competition/2027-illustration,
+2026-12-24T15:22:25+00:00,pipeline,error,b84cfe739c,https://www.commarts.com/competition/2027-illustration,Gemini: HTTP 404
+2026-12-24T15:22:27+00:00,fetch,started,96c72c8f26,https://cidea-union.com/2027-call-for-entries/,
+2026-12-24T15:22:27+00:00,fetch,ok,96c72c8f26,https://cidea-union.com/2027-call-for-entries/,
+2026-12-24T15:22:27+00:00,pipeline,error,96c72c8f26,https://cidea-union.com/2027-call-for-entries/,Gemini: HTTP 404
+2026-12-24T15:22:29+00:00,fetch,started,6d21cbdabf,https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/,
+2026-12-24T15:22:31+00:00,fetch,ok,6d21cbdabf,https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/,
+2026-12-24T15:22:31+00:00,pipeline,error,6d21cbdabf,https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/,Gemini: HTTP 404
+2026-12-24T15:22:33+00:00,fetch,started,d4873c706d,https://lagolago.nl/en/editorial/open-call-on-the-water,
+2026-12-24T15:22:33+00:00,fetch,ok,d4873c706d,https://lagolago.nl/en/editorial/open-call-on-the-water,
+2026-12-24T15:22:33+00:00,pipeline,error,d4873c706d,https://lagolago.nl/en/editorial/open-call-on-the-water,Gemini: HTTP 404
+2026-12-24T15:22:35+00:00,fetch,started,c29b435a0e,https://playsustain.pl/en/events/designers-play-sustain-2027/,
+2026-12-24T15:22:36+00:00,fetch,ok,c29b435a0e,https://playsustain.pl/en/events/designers-play-sustain-2027/,
+2026-12-24T15:22:36+00:00,pipeline,error,c29b435a0e,https://playsustain.pl/en/events/designers-play-sustain-2027/,Gemini: HTTP 404
+2026-12-24T15:22:38+00:00,fetch,started,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,
+2026-12-24T15:22:38+00:00,pipeline,error,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,Источник: HTTP 403
+2026-12-24T15:22:40+00:00,fetch,started,8b00a08b04,https://stripe.com/careers/listing/product-design-intern/8332683,
+2026-12-24T15:22:40+00:00,fetch,ok,8b00a08b04,https://stripe.com/careers/listing/product-design-intern/8332683,
+2026-12-24T15:22:40+00:00,pipeline,error,8b00a08b04,https://stripe.com/careers/listing/product-design-intern/8332683,Gemini: HTTP 404
+2026-12-24T15:22:42+00:00,fetch,started,1c531a317a,https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern,
+2026-12-24T15:22:43+00:00,fetch,ok,1c531a317a,https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern,
+2026-12-24T15:22:44+00:00,pipeline,error,1c531a317a,https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern,Gemini: HTTP 404
+2026-12-24T15:22:46+00:00,fetch,started,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,
+2026-12-24T15:22:46+00:00,pipeline,error,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,Переадресация на другой домен
+2026-12-24T15:22:48+00:00,fetch,started,3aa028fffc,https://job-boards.greenhouse.io/addepar1/jobs/8927595002,
+2026-12-24T15:22:48+00:00,fetch,ok,3aa028fffc,https://job-boards.greenhouse.io/addepar1/jobs/8927595002,
+2026-12-24T15:22:48+00:00,pipeline,error,3aa028fffc,https://job-boards.greenhouse.io/addepar1/jobs/8927595002,Gemini: HTTP 404
+2026-12-24T15:22:50+00:00,fetch,started,e1222fce0f,https://www.saicdesignchallenge.com/opportunities,
+2026-12-24T15:22:51+00:00,fetch,ok,e1222fce0f,https://www.saicdesignchallenge.com/opportunities,
+2026-12-24T15:22:51+00:00,pipeline,error,e1222fce0f,https://www.saicdesignchallenge.com/opportunities,Gemini: HTTP 404
+2026-12-24T15:22:53+00:00,fetch,started,9d893acac1,https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf,
+2026-12-24T15:22:54+00:00,fetch,ok,9d893acac1,https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf,
+2026-12-24T15:22:54+00:00,pipeline,error,9d893acac1,https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf,Gemini: HTTP 404
+2026-12-24T15:22:56+00:00,fetch,started,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,
+2026-12-24T15:22:56+00:00,pipeline,error,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,Переадресация на другой домен
+2026-12-24T15:22:58+00:00,fetch,started,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,
+2026-12-24T15:22:59+00:00,pipeline,error,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,Источник: HTTP 429
