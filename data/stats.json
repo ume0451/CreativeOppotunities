@@ -1,11 +1,10 @@
 {
-  "updated_at": "2026-12-24T16:21:06+00:00",
+  "updated_at": "2026-12-24T16:21:08+00:00",
   "materials": 38,
   "by_status": {
     "error": 10,
-    "published": 4,
+    "published": 5,
     "rejected": 17,
-    "publishing": 1,
     "ready": 6
   },
   "events": {
@@ -21,16 +20,17 @@
     "verification:ready": 11,
     "filter:rejected": 17,
     "moderation:approved": 5,
-    "publish:published": 4
+    "publish:published": 5
   },
   "drafts_created": 24,
-  "published": 4,
+  "published": 5,
   "rejected": 17,
   "pending_review": 6,
   "published_links": [
     "https://t.me/CreativeOp/11",
     "https://t.me/CreativeOp/12",
     "https://t.me/CreativeOp/13",
-    "https://t.me/CreativeOp/14"
+    "https://t.me/CreativeOp/14",
+    "https://t.me/CreativeOp/15"
   ]
 }
