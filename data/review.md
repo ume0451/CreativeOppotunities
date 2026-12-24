@@ -1,38 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:20:57+00:00
+Обновлено: 2026-12-24T16:21:01+00:00
 
-Готово к модерации: 8. Опубликовано: 3. Отбраковано: 17.
+Готово к модерации: 7. Опубликовано: 3. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## 6d21cbdabf · The 15th International Poznań Graphic Arts Biennale 2027 – REPLAY
-
-Источник: https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/
-
-COMPETITION
-The 15th International Poznań Graphic Arts Biennale 2027 – REPLAY
-
-Международный конкурс графического искусства, посвященный теме повторения как художественной стратегии. Участникам предлагается представить свои графические работы, созданные в период с 2025 по 2027 год.
-
-Кому: Совершеннолетние авторы из любых стран.
-Формат: Первый этап — онлайн-подача; на второй этап отобранные авторы отправляют оригиналы работ в Познань, Польша.
-Стоимость / оплата: Не указано в источнике
-Дедлайн: 2027-02-05 · 5 февраля 2027
-Статус: Прием открыт
-
-Для портфолио: Работы, номинированные на награды, попадут на выставку и в сопровождающий ее каталог.
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/
-
-**Короткие фрагменты подтверждения:**
-- title: The 15th International Poznań Graphic Arts Biennale 2027 – REPLAY
-- summary: authors are invited to submit preview files of their original graphic works
-- eligibility: The competition is open to adult creators from all over the world.
-- format: via the online Application Form
-- deadline: 5 February 2027
-- availability: Submissions must be completed by 5 February 2027
 
 ## d4873c706d · Lago Lago 2027: On the water
 
@@ -238,6 +210,7 @@ COMPETITION
 
 - 0f7ec6a7b8 · error · Источник: HTTP 403 · https://ifdesign.com/en/if-design-student-award
 - 96c72c8f26 · rejected · ИИ-верификация: ["В черновике неверно указана информация об оплате: конкурс платный для всех участников (включая студентов, начиная со второй работы), также предусмотрен дополн · https://cidea-union.com/2027-call-for-entries/
+- 6d21cbdabf · publishing ·  · https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/
 - c29b435a0e · rejected · ИИ-верификация: ["В черновике указано, что категория Digital-2-AI Eco-Design открыта только для резидентов Польши, однако в источнике не указано ограничение по резидентству для · https://playsustain.pl/en/events/designers-play-sustain-2027/
 - 024ec6ed05 · error · Источник: HTTP 403 · https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open
 - 8b00a08b04 · rejected · Слишком длинный фрагмент подтверждения: format · https://stripe.com/careers/listing/product-design-intern/8332683
