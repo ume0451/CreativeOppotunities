@@ -5,8 +5,8 @@
     "url": "https://ifdesign.com/en/if-design-student-award",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:17+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:29:38+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -14,36 +14,105 @@
     "name": "D&AD New Blood",
     "url": "https://www.dandad.org/awards/new-blood-awards",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:19+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:31:07+00:00",
     "source_hash": "74d0118d7348224f4d97499ac744c8cd9db06cb82ff0e42af62eeace9238cdfd",
     "source_final_url": "https://www.dandad.org/awards/new-blood-awards",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "D&AD New Blood Awards 2027",
+      "category": "competition",
+      "summary": "Международный конкурс для начинающих креаторов, предлагающий решить реальные брифы от известных брендов. Участие помогает пополнить портфолио и получить профессиональную оценку работ.",
+      "eligibility": "Students and emerging creatives",
+      "format": "Не указано в источнике",
+      "cost": "Не указано в источнике",
+      "deadline": "2027-03-11",
+      "deadline_note": "11 March 2027, 17:00 GMT",
+      "availability": "open",
+      "benefit": "Участие в конкурсе позволяет поработать над реальными задачами индустрии и получить признание экспертов, что полезно для старта карьеры.",
+      "evidence": {
+        "title": "D&AD New Blood Awards",
+        "summary": "Our awards for students and emerging creatives build portfolios, kickstart careers",
+        "eligibility": "students and emerging creatives",
+        "format": "",
+        "cost": "",
+        "deadline": "11 March 2027, 17:00 GMT",
+        "availability": "Briefs live"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "f53588c870",
     "name": "CLAYMIRE",
     "url": "https://claymire.org/competitions/object/",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:22+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:31:28+00:00",
     "source_hash": "569a701c55e1deeee5bc9c27b017fb5dfb8f12974e81c5a5f54da01449558aba",
     "source_final_url": "https://claymire.org/competitions/object/",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "OBJECT International Design Competition",
+      "category": "competition",
+      "summary": "Международный конкурс по переосмыслению повседневных предметов с помощью параметрического дизайна. Участникам предлагается разработать систему в Rhino и Grasshopper для создания адаптивных объектов.",
+      "eligibility": "Открыто для студентов, архитекторов, дизайнеров, инженеров и всех желающих, индивидуально или в командах до 2 человек.",
+      "format": "Международный, онлайн-участие.",
+      "cost": "50 USD (до 12 января), 80 USD (с 13 января).",
+      "deadline": "2027-02-20",
+      "deadline_note": "20 February 2027, EST (GMT−5).",
+      "availability": "open",
+      "benefit": "Возможность пополнить портфолио проектом с использованием вычислительного дизайна и получить доступ к бесплатным обучающим воркшопам по Rhino и Grasshopper.",
+      "evidence": {
+        "title": "OBJECT · CLAYMIRE",
+        "summary": "inviting participants to rethink everyday objects through computational design",
+        "eligibility": "Open internationally",
+        "format": "Online",
+        "cost": "Standard USD 50",
+        "deadline": "20 February 2027",
+        "availability": "Registration Open"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "b84cfe739c",
     "name": "Communication Arts",
     "url": "https://www.commarts.com/competition/2027-illustration",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:24+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:31:37+00:00",
     "source_hash": "d4f73d54b919b782c828326a93c3c6fd32060905e0db325803b94cd130399baa",
     "source_final_url": "https://www.commarts.com/competition/2027-illustration",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "2027 Illustration Competition",
+      "category": "competition",
+      "summary": "Международный конкурс иллюстрации от Communication Arts. Участникам предлагается подать работы, созданные в период с января 2026 по январь 2027 года, для оценки профессиональным жюри.",
+      "eligibility": "Иллюстраторы со всего мира; есть отдельная категория для студенческих работ.",
+      "format": "Международный, онлайн-подача.",
+      "cost": "Не указано в источнике (требуется оплата взноса, размер зависит от категории).",
+      "deadline": "2027-01-08",
+      "deadline_note": "Midnight (Pacific Time), 8 января 2027 года; возможна поздняя подача до 22 января 2027 года с доплатой.",
+      "availability": "open",
+      "benefit": "Победа в конкурсе обеспечивает публикацию работы в ежегоднике Communication Arts и международное признание в профессиональном сообществе.",
+      "evidence": {
+        "title": "2027 Illustration Competition",
+        "summary": "honored the craft of talented illustrators from around the world",
+        "eligibility": "Entries may originate from any country",
+        "format": "All competition entries are processed through our online competition system",
+        "cost": "For a list of fees, please download the category PDF",
+        "deadline": "January 08, 2027",
+        "availability": "Enter Now"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "96c72c8f26",
@@ -51,47 +120,93 @@
     "url": "https://cidea-union.com/2027-call-for-entries/",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:27+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:31:39+00:00",
     "source_hash": "22c41ae2ae5b89dafff137f491909b9feb629a7975ed4d840ce4a6683701bb68",
     "source_final_url": "https://cidea-union.com/2027-call-for-entries/",
-    "reason": "Gemini: HTTP 404"
+    "reason": "Ошибка сети: ConnectError"
   },
   {
     "id": "6d21cbdabf",
     "name": "Galeria Miejska Arsenał",
     "url": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:29+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:33:23+00:00",
     "source_hash": "f40c733f658a835ad8a80fb917efef181a799992f0976c6b51c7563ef00773bc",
     "source_final_url": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "The 15th International Poznań Graphic Arts Biennale 2027 – REPLAY",
+      "category": "competition",
+      "summary": "Международный конкурс графического искусства, посвященный теме повторения как художественной стратегии. Участникам предлагается представить свои графические работы, созданные в период с 2025 по 2027 год.",
+      "eligibility": "Adult creators from all over the world",
+      "format": "International, online submission for stage one",
+      "cost": "Не указано в источнике",
+      "deadline": "2027-02-05",
+      "deadline_note": "2027-02-05",
+      "availability": "open",
+      "benefit": "Участие в биеннале дает возможность представить работы на выставке и попасть в каталог, что полезно для пополнения портфолио.",
+      "evidence": {
+        "title": "The 15th International Poznań Graphic Arts Biennale 2027 – REPLAY",
+        "summary": "authors are invited to submit preview files of their original graphic works",
+        "eligibility": "The competition is open to adult creators from all over the world.",
+        "format": "via the online Application Form",
+        "cost": "",
+        "deadline": "5 February 2027",
+        "availability": "Submissions must be completed by 5 February 2027"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "d4873c706d",
     "name": "Lago Lago",
     "url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:33+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:33:31+00:00",
     "source_hash": "1b61af064ad68ee5d9f18f6968f86600ae57ce6cd1bc865dd1a10ad160b473a5",
     "source_final_url": "https://lagolago.nl/en/editorial/open-call-on-the-water",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "Lago Lago 2027: On the water",
+      "category": "open_brief",
+      "summary": "Конкурс на создание плавучего арт-объекта для фестиваля Lago Lago 2027. Участникам предлагается разработать концепцию инсталляции, которая днем служит местом отдыха, а ночью — световым арт-объектом.",
+      "eligibility": "Архитекторы, дизайнеры, художники и строители (индивидуально или в составе команды). Требуется опыт реализации минимум двух пространственных работ в масштабе 1:1.",
+      "format": "Нидерланды, Stroombroek",
+      "cost": "Не указано в источнике",
+      "deadline": "2027-01-24",
+      "deadline_note": "23:59",
+      "availability": "open",
+      "benefit": "Возможность реализовать масштабный проект с производственным бюджетом и профессиональной документацией для портфолио.",
+      "evidence": {
+        "title": "Open call Lago Lago 2027: On the water",
+        "summary": "Design and build a floating work for Lago Lago 2027.",
+        "eligibility": "You do need to have realised at least two spatial works at 1:1 scale.",
+        "format": "On the lake at Stroombroek",
+        "cost": "",
+        "deadline": "24 January 2027",
+        "availability": "Apply by 24 January 2027"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "c29b435a0e",
     "name": "Designers Play Sustain",
     "url": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:35+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:33:33+00:00",
     "source_hash": "6e559c521d839437e829bbccecd27cf85edb88544d7ad20ffe781bd6eb24c491",
     "source_final_url": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
-    "reason": "Gemini: HTTP 404"
+    "reason": "ИИ-верификация: [\"В черновике указано, что категория Digital-2-AI Eco-Design открыта только для резидентов Польши, однако в источнике не указано ограничение по резидентству для"
   },
   {
     "id": "024ec6ed05",
@@ -99,8 +214,8 @@
     "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:38+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:33:47+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -108,24 +223,47 @@
     "name": "Stripe Careers",
     "url": "https://stripe.com/careers/listing/product-design-intern/8332683",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:40+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:33:49+00:00",
     "source_hash": "f22bd3b1f36627a25e714661548c14320dabf2283438e8a5bca963ad9c076077",
     "source_final_url": "https://stripe.com/careers/listing/product-design-intern/8332683",
-    "reason": "Gemini: HTTP 404"
+    "reason": "Слишком длинный фрагмент подтверждения: format"
   },
   {
     "id": "1c531a317a",
     "name": "Bugaboo Careers",
     "url": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:42+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:34:33+00:00",
     "source_hash": "19dc342fe080b92973184626500ba98feeeb010df898181e6c121264254f79da",
     "source_final_url": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "Visual & Packaging Design Intern",
+      "category": "internship",
+      "summary": "Стажировка в компании Bugaboo для работы над упаковкой, инструкциями и визуальными материалами. Предстоит заниматься адаптацией макетов, созданием иллюстраций и подготовкой файлов к печати.",
+      "eligibility": "Студенты направлений графического дизайна, визуальных коммуникаций или издательского дела.",
+      "format": "Амстердам, офис (On-site)",
+      "cost": "Стипендия 500 евро в месяц",
+      "deadline": null,
+      "deadline_note": "Не указано в источнике",
+      "availability": "open",
+      "benefit": "Возможность получить практический опыт работы с технической документацией и предпечатной подготовкой в международной компании.",
+      "evidence": {
+        "title": "Visual & Packaging Design Intern",
+        "summary": "support the creation and localization of product artwork and communication materials",
+        "eligibility": "Currently pursuing a degree or diploma in Desktop Publishing, Graphic Design",
+        "format": "Amsterdam · On-site",
+        "cost": "Monthly internship allowance of 500 EUR",
+        "deadline": "",
+        "availability": "Apply for this job"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "35edbc012d",
@@ -133,8 +271,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:46+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:34:35+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -142,36 +280,59 @@
     "name": "Addepar Careers",
     "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:48+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:34:37+00:00",
     "source_hash": "35c01f91f4e20ea811b75d65e11261939307fcd061e7bdb11691e44f1049a976",
     "source_final_url": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
-    "reason": "Gemini: HTTP 404"
+    "reason": "Не найдено точное подтверждение: summary"
   },
   {
     "id": "e1222fce0f",
     "name": "SAIC Design Challenge",
     "url": "https://www.saicdesignchallenge.com/opportunities",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:50+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:34:42+00:00",
     "source_hash": "80fa37d015ceb6d67c20ddd30231d8e1f6ad6f918b7714a1d9ee861dffbba24a",
     "source_final_url": "https://www.saicdesignchallenge.com/opportunities",
-    "reason": "Gemini: HTTP 404"
+    "reason": "Слишком длинный фрагмент подтверждения: summary"
   },
   {
     "id": "9d893acac1",
     "name": "ArchDaily Student Project Awards",
     "url": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:53+00:00",
+    "status": "ready",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:35:08+00:00",
     "source_hash": "43ee38d290309e888a2df0cbba7cab841af2dc7d7d61c2eb389d8fd797f3c45c",
     "source_final_url": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
-    "reason": "Gemini: HTTP 404"
+    "reason": "",
+    "draft": {
+      "relevant": true,
+      "title": "ArchDaily Student Project Awards 2027",
+      "category": "competition",
+      "summary": "Международный конкурс для студентов архитектурных и дизайнерских специальностей. Участникам предлагается разработать проект городского вмешательства, отвечающий на актуальные социальные или экологические вызовы.",
+      "eligibility": "Студенты бакалавриата и магистратуры (1-6 курсы) с активной подпиской ArchDaily Campus. Не для PhD.",
+      "format": "Международный, онлайн-подача",
+      "cost": "Требуется платная подписка ArchDaily Campus",
+      "deadline": "2027-01-31",
+      "deadline_note": "11:59 p.m. CET",
+      "availability": "open",
+      "benefit": "Победители получат денежный приз и возможность реализовать прототип проекта в Милане при поддержке Dropcity.",
+      "evidence": {
+        "title": "ArchDaily Student Project Awards 2027",
+        "summary": "invite students to translate an urban question into a tangible architectural proposition",
+        "eligibility": "student currently enrolled in Years 1 to 6 of a higher-education programme",
+        "format": "Projects must be submitted exclusively through the official online submission form",
+        "cost": "An ArchDaily Campus subscription is required to submit",
+        "deadline": "January 31, 2027",
+        "availability": "Submissions Open"
+      }
+    },
+    "model": "gemini-3.1-flash-lite"
   },
   {
     "id": "4ee4e8cee2",
@@ -179,8 +340,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:56+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:35:10+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -189,8 +350,65 @@
     "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:22:58+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:35:12+00:00",
     "reason": "Источник: HTTP 429"
+  },
+  {
+    "id": "2b9dde4128",
+    "name": "DBEW Award",
+    "url": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "discovery": "seed",
+    "status": "ready",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:35:20+00:00",
+    "source_hash": "805ea901a2521a896f383bd04f053993510fd5962259abe7a95710ccd6fa7189",
+    "source_final_url": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "draft": {
+      "relevant": true,
+      "title": "DBEW Award 2027",
+      "category": "competition",
+      "summary": "Международный студенческий конкурс дизайна, направленный на поиск инновационных решений, объединяющих восточные и западные ценности. Участникам предлагается представить проекты в пяти категориях, включая архитектуру, визуальный дизайн и AI-проекты.",
+      "eligibility": "Студенты бакалавриата и магистратуры (включая выпускников, окончивших обучение не ранее 1 декабря 2024 года). Обязательно наличие научного руководителя.",
+      "format": "Международный, онлайн-подача",
+      "cost": "30 USD за каждую заявку",
+      "deadline": "2027-02-14",
+      "deadline_note": "23:59 Korea Standard Time (UTC+9)",
+      "availability": "open",
+      "benefit": "Участие в международном конкурсе позволяет получить профессиональную оценку от экспертного жюри и денежный приз, а также продемонстрировать свои работы на выставке в Сеуле.",
+      "evidence": {
+        "title": "DBEW Award 2027",
+        "summary": "international student design award that looks at work from design education together with its process",
+        "eligibility": "Undergraduate and graduate students in design- related programs worldwide",
+        "format": "online review by ﬁeld",
+        "cost": "USD 30 per entry",
+        "deadline": "February 14, 2027 (Sun) 23:59, KST",
+        "availability": "Submission period December 1, 2026 (Tue) 00:00 ‒ February 14, 2027"
+      }
+    },
+    "reason": "",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "4a59bb1c06",
+    "name": "BICeBé",
+    "url": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
+    "discovery": "seed",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:35:22+00:00",
+    "reason": "Слишком большой документ"
+  },
+  {
+    "id": "f812e24767",
+    "name": "Canadian Society for Applied Arts and Technology",
+    "url": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:35:25+00:00",
+    "source_hash": "54e397f8bbe812bd991aef7094aefe739795254315e422e876a011df90cc9534",
+    "source_final_url": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
+    "reason": "Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года."
   }
 ]

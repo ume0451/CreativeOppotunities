@@ -430,5 +430,645 @@
     "id": "",
     "source": "",
     "detail": "Участников канала: 2"
+  },
+  {
+    "time": "2026-12-24T15:29:21+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://www.commarts.com/competitions",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-24T15:29:21+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://globalgamejam.org/news",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:29:37+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://cidea-union.com/",
+    "detail": "Ошибка сети: ConnectError"
+  },
+  {
+    "time": "2026-12-24T15:29:37+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:29:37+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://claymire.org/competitions/",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-24T15:29:38+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true",
+    "detail": "Новых вакансий: 0"
+  },
+  {
+    "time": "2026-12-24T15:29:38+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:29:38+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:29:40+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "28f484c89b",
+    "source": "https://www.dandad.org/awards/new-blood-awards",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:29:40+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "28f484c89b",
+    "source": "https://www.dandad.org/awards/new-blood-awards",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:00+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "28f484c89b",
+    "source": "https://www.dandad.org/awards/new-blood-awards",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:00+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "28f484c89b",
+    "source": "https://www.dandad.org/awards/new-blood-awards",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:07+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "28f484c89b",
+    "source": "https://www.dandad.org/awards/new-blood-awards",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:09+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "f53588c870",
+    "source": "https://claymire.org/competitions/object/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:09+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "f53588c870",
+    "source": "https://claymire.org/competitions/object/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:25+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "f53588c870",
+    "source": "https://claymire.org/competitions/object/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:25+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "f53588c870",
+    "source": "https://claymire.org/competitions/object/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:28+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "f53588c870",
+    "source": "https://claymire.org/competitions/object/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:30+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "b84cfe739c",
+    "source": "https://www.commarts.com/competition/2027-illustration",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:30+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "b84cfe739c",
+    "source": "https://www.commarts.com/competition/2027-illustration",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:32+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "b84cfe739c",
+    "source": "https://www.commarts.com/competition/2027-illustration",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:32+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "b84cfe739c",
+    "source": "https://www.commarts.com/competition/2027-illustration",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:37+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "b84cfe739c",
+    "source": "https://www.commarts.com/competition/2027-illustration",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:39+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:55+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": "Ошибка сети: ConnectError"
+  },
+  {
+    "time": "2026-12-24T15:31:57+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "6d21cbdabf",
+    "source": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:31:58+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "6d21cbdabf",
+    "source": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:32:00+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "6d21cbdabf",
+    "source": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:32:00+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "6d21cbdabf",
+    "source": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:23+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "6d21cbdabf",
+    "source": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:25+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "d4873c706d",
+    "source": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:25+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "d4873c706d",
+    "source": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:29+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "d4873c706d",
+    "source": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:29+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "d4873c706d",
+    "source": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:31+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "d4873c706d",
+    "source": "https://lagolago.nl/en/editorial/open-call-on-the-water",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:33+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "c29b435a0e",
+    "source": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:34+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "c29b435a0e",
+    "source": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:41+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "c29b435a0e",
+    "source": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:41+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "c29b435a0e",
+    "source": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:45+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "c29b435a0e",
+    "source": "https://playsustain.pl/en/events/designers-play-sustain-2027/",
+    "detail": "ИИ-верификация: [\"В черновике указано, что категория Digital-2-AI Eco-Design открыта только для резидентов Польши, однако в источнике не указано ограничение по резидентству для"
+  },
+  {
+    "time": "2026-12-24T15:33:47+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:47+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:33:49+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "8b00a08b04",
+    "source": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:33:49+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "8b00a08b04",
+    "source": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:05+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "8b00a08b04",
+    "source": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:05+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "8b00a08b04",
+    "source": "https://stripe.com/careers/listing/product-design-intern/8332683",
+    "detail": "Слишком длинный фрагмент подтверждения: format"
+  },
+  {
+    "time": "2026-12-24T15:34:07+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "1c531a317a",
+    "source": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:07+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "1c531a317a",
+    "source": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:08+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "1c531a317a",
+    "source": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:08+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "1c531a317a",
+    "source": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:33+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "1c531a317a",
+    "source": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:35+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:35+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": "Переадресация на другой домен"
+  },
+  {
+    "time": "2026-12-24T15:34:37+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "3aa028fffc",
+    "source": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:37+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "3aa028fffc",
+    "source": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:40+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "3aa028fffc",
+    "source": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:40+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "3aa028fffc",
+    "source": "https://job-boards.greenhouse.io/addepar1/jobs/8927595002",
+    "detail": "Не найдено точное подтверждение: summary"
+  },
+  {
+    "time": "2026-12-24T15:34:42+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "e1222fce0f",
+    "source": "https://www.saicdesignchallenge.com/opportunities",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:42+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "e1222fce0f",
+    "source": "https://www.saicdesignchallenge.com/opportunities",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:57+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "e1222fce0f",
+    "source": "https://www.saicdesignchallenge.com/opportunities",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:34:57+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "e1222fce0f",
+    "source": "https://www.saicdesignchallenge.com/opportunities",
+    "detail": "Слишком длинный фрагмент подтверждения: summary"
+  },
+  {
+    "time": "2026-12-24T15:34:59+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "9d893acac1",
+    "source": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:00+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "9d893acac1",
+    "source": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:02+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "9d893acac1",
+    "source": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:02+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "9d893acac1",
+    "source": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:08+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "9d893acac1",
+    "source": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:10+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "4ee4e8cee2",
+    "source": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:10+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "4ee4e8cee2",
+    "source": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
+    "detail": "Переадресация на другой домен"
+  },
+  {
+    "time": "2026-12-24T15:35:12+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "9d205953a2",
+    "source": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:12+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "9d205953a2",
+    "source": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
+    "detail": "Источник: HTTP 429"
+  },
+  {
+    "time": "2026-12-24T15:35:14+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "2b9dde4128",
+    "source": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:16+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "2b9dde4128",
+    "source": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:18+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "2b9dde4128",
+    "source": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:18+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "2b9dde4128",
+    "source": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:20+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "2b9dde4128",
+    "source": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:22+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "4a59bb1c06",
+    "source": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:23+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "4a59bb1c06",
+    "source": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
+    "detail": "Слишком большой документ"
+  },
+  {
+    "time": "2026-12-24T15:35:25+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "f812e24767",
+    "source": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:26+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "f812e24767",
+    "source": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:35:28+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "f812e24767",
+    "source": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
+    "detail": "Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года."
   }
 ]
