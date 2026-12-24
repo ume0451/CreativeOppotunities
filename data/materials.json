@@ -364,7 +364,7 @@
     "name": "ArchDaily Student Project Awards",
     "url": "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 2,
     "checked_at": "2026-12-24T16:21:19+00:00",
     "source_hash": "43ee38d290309e888a2df0cbba7cab841af2dc7d7d61c2eb389d8fd797f3c45c",
@@ -399,7 +399,10 @@
       "notes": "Уточнены размер приза, число победителей и условия поездки.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:19+00:00"
+    "approved_at": "2026-12-24T16:21:19+00:00",
+    "published_at": "2026-12-24T16:21:20+00:00",
+    "telegram_message_id": 17,
+    "telegram_url": "https://t.me/CreativeOp/17"
   },
   {
     "id": "4ee4e8cee2",
