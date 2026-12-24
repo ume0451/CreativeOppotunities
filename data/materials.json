@@ -718,7 +718,7 @@
     "name": "Siemens Design Challenge",
     "url": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 1,
     "checked_at": "2026-12-24T16:21:40+00:00",
     "source_hash": "d7e2962f98aaf8622435aff3930bb96bc89823c6c35fa837358844b16e809ff4",
@@ -753,7 +753,10 @@
       "notes": "Уточнены сроки отдельно для двух треков, размеры команд и условия поддержки.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:40+00:00"
+    "approved_at": "2026-12-24T16:21:40+00:00",
+    "published_at": "2026-12-24T16:21:42+00:00",
+    "telegram_message_id": 21,
+    "telegram_url": "https://t.me/CreativeOp/21"
   },
   {
     "id": "1891bf7a11",
