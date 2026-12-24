@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-24T16:20:47+00:00",
+  "updated_at": "2026-12-24T16:20:50+00:00",
   "materials": 38,
   "by_status": {
     "error": 10,
     "published": 1,
-    "ready": 10,
+    "publishing": 1,
+    "ready": 9,
     "rejected": 17
   },
   "events": {
@@ -19,13 +20,13 @@
     "validation:ok": 18,
     "verification:ready": 11,
     "filter:rejected": 17,
-    "moderation:approved": 1,
+    "moderation:approved": 2,
     "publish:published": 1
   },
   "drafts_created": 24,
   "published": 1,
   "rejected": 17,
-  "pending_review": 10,
+  "pending_review": 9,
   "published_links": [
     "https://t.me/CreativeOp/11"
   ]

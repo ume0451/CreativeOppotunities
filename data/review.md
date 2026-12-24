@@ -1,39 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:20:47+00:00
+Обновлено: 2026-12-24T16:20:50+00:00
 
-Готово к модерации: 10. Опубликовано: 1. Отбраковано: 17.
+Готово к модерации: 9. Опубликовано: 1. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## f53588c870 · OBJECT International Design Competition
-
-Источник: https://claymire.org/competitions/object/
-
-COMPETITION
-OBJECT International Design Competition
-
-Международный конкурс по переосмыслению повседневных предметов с помощью вычислительного дизайна. Нужно разработать объект и показать варианты, полученные из одной параметрической системы в Rhino и Grasshopper.
-
-Кому: Дизайнеры, студенты и другие участники из разных стран; индивидуально или в командах до 2 человек. Предыдущий опыт вычислительного дизайна не обязателен.
-Формат: Международный, онлайн-участие.
-Стоимость / оплата: 50 USD (до 12 января), 80 USD (с 13 января).
-Дедлайн: 2027-02-20 · 20 февраля 2027, EST (UTC−5)
-Статус: Прием открыт
-
-Для портфолио: Можно подготовить предметный проект для портфолио. Зарегистрированным участникам доступны бесплатные онлайн-воркшопы.
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://claymire.org/competitions/object/
-
-**Короткие фрагменты подтверждения:**
-- title: OBJECT · CLAYMIRE
-- summary: inviting participants to rethink everyday objects through computational design
-- eligibility: Open internationally
-- format: Online
-- cost: Standard USD 50
-- deadline: 20 February 2027
-- availability: Registration Open
 
 ## b84cfe739c · 2027 Illustration Competition
 
@@ -295,6 +266,7 @@ COMPETITION
 ## Отклоненные и проблемные материалы
 
 - 0f7ec6a7b8 · error · Источник: HTTP 403 · https://ifdesign.com/en/if-design-student-award
+- f53588c870 · publishing ·  · https://claymire.org/competitions/object/
 - 96c72c8f26 · rejected · ИИ-верификация: ["В черновике неверно указана информация об оплате: конкурс платный для всех участников (включая студентов, начиная со второй работы), также предусмотрен дополн · https://cidea-union.com/2027-call-for-entries/
 - c29b435a0e · rejected · ИИ-верификация: ["В черновике указано, что категория Digital-2-AI Eco-Design открыта только для резидентов Польши, однако в источнике не указано ограничение по резидентству для · https://playsustain.pl/en/events/designers-play-sustain-2027/
 - 024ec6ed05 · error · Источник: HTTP 403 · https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open
