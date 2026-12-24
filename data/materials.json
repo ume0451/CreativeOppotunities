@@ -104,7 +104,7 @@
     "name": "Communication Arts",
     "url": "https://www.commarts.com/competition/2027-illustration",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 2,
     "checked_at": "2026-12-24T16:20:55+00:00",
     "source_hash": "d4f73d54b919b782c828326a93c3c6fd32060905e0db325803b94cd130399baa",
@@ -139,7 +139,10 @@
       "notes": "Добавлены запрет text-to-image и точный размер доплаты; убрано обещание признания.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:20:55+00:00"
+    "approved_at": "2026-12-24T16:20:55+00:00",
+    "published_at": "2026-12-24T16:20:57+00:00",
+    "telegram_message_id": 13,
+    "telegram_url": "https://t.me/CreativeOp/13"
   },
   {
     "id": "96c72c8f26",
