@@ -1,6 +1,13 @@
 {
   "seeds": [
-    {"name":"iF Design","url":"https://ifdesign.com/en/if-design-student-award"},
+    {"name":"Type Directors Club","url":"https://tdc.org/scholarship/"},
+    {"name":"Zlin Design Week","url":"https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/"},
+    {"name":"Figma Careers","url":"https://job-boards.greenhouse.io/figma/jobs/6180005004"},
+    {"name":"Siemens Design Challenge","url":"https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/"},
+    {"name":"Devs That Jam","url":"https://itch.io/jam/dtj-ggj-2027"},
+    {"name":"Indie Game Utopia","url":"https://itch.io/jam/iguwinterjam2027"},
+    {"name":"GameVision","url":"https://itch.io/jam/gamevision-20271-"},
+    {"name":"SEGD Global Design Awards","url":"https://segd.org/awards/global-design-award-categories/"},{"name":"iF Design","url":"https://ifdesign.com/en/if-design-student-award"},
     {"name":"D&AD New Blood","url":"https://www.dandad.org/awards/new-blood-awards"},
     {"name":"CLAYMIRE","url":"https://claymire.org/competitions/object/"},
     {"name":"Communication Arts","url":"https://www.commarts.com/competition/2027-illustration"},
