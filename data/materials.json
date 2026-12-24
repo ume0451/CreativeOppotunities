@@ -285,7 +285,7 @@
     "name": "Bugaboo Careers",
     "url": "https://careers.bugaboo.com/jobs/8901435-visual-packaging-design-intern",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 2,
     "checked_at": "2026-12-24T16:21:13+00:00",
     "source_hash": "19dc342fe080b92973184626500ba98feeeb010df898181e6c121264254f79da",
@@ -320,7 +320,10 @@
       "notes": "Добавлены ключевые навыки, английский, портфолио и уточнение компенсации.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:13+00:00"
+    "approved_at": "2026-12-24T16:21:13+00:00",
+    "published_at": "2026-12-24T16:21:14+00:00",
+    "telegram_message_id": 16,
+    "telegram_url": "https://t.me/CreativeOp/16"
   },
   {
     "id": "35edbc012d",
