@@ -1,8 +1,8 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T15:51:20+00:00
+Обновлено: 2026-12-24T16:04:23+00:00
 
-Готово к модерации: 9. Опубликовано: 0. Отбраковано: 10.
+Готово к модерации: 11. Опубликовано: 0. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
 
@@ -262,10 +262,67 @@ COMPETITION
 - deadline: May 07, 2027
 - availability: Enter Now
 
+## ff6f77f754 · Product Design Intern (2027) at Figma
+
+Источник: https://job-boards.greenhouse.io/figma/jobs/6180005004
+
+INTERNSHIP
+Product Design Intern (2027) at Figma
+
+Летняя стажировка для начинающих дизайнеров в Figma. Предстоит работать над реальными проектами, создавать прототипы и взаимодействовать с командой продукта.
+
+Кому: Студенты или начинающие специалисты с навыками визуального дизайна и прототипирования.
+Формат: Сан-Франциско, США или Нью-Йорк, США (офисный формат)
+Стоимость / оплата: 46 USD в час
+Дедлайн: Не указан; проверьте актуальность на сайте
+Статус: Прием открыт
+
+Для портфолио: Возможность поработать над продуктовыми задачами в крупной дизайн-компании и получить менторскую поддержку.
+
+Проверено: 2026-12-24 · ИИ; ожидает редактора
+Первоисточник: https://job-boards.greenhouse.io/figma/jobs/6180005004
+
+**Короткие фрагменты подтверждения:**
+- title: Product Design Intern (2027)
+- summary: Own real impactful projects and take them from ideation to execution.
+- eligibility: A demonstrated baseline in visual design and/or interaction design skills
+- format: based out of our San Francisco or New York hub
+- cost: Internship $46 - $46 USD
+- availability: Apply
+
+## 6cd0293b10 · 2027 Expedite Design Challenge
+
+Источник: https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/
+
+COMPETITION
+2027 Expedite Design Challenge
+
+Международный конкурс для студентов, предлагающий разработать устойчивые продукты или процессы с использованием новых технологий. Участники могут выбрать командный трек по проектированию или индивидуальный трек по развитию навыков.
+
+Кому: Студенты любых дисциплин со всего мира
+Формат: Гибридный формат: онлайн-этапы и финалы, очные визиты для победителей
+Стоимость / оплата: Бесплатно
+Дедлайн: 2027-01-28 · 12:00 noon EST / 6:00 pm CET для первого раунда командного трека
+Статус: Прием открыт
+
+Для портфолио: Участие дает возможность получить доступ к профессиональному ПО, менторству от экспертов Siemens и пополнить портфолио реальным кейсом.
+
+Проверено: 2026-12-24 · ИИ; ожидает редактора
+Первоисточник: https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/
+
+**Короткие фрагменты подтверждения:**
+- title: The 2027 Expedite Design Challenge Is Live
+- summary: Siemens is challenging students worldwide to use design, emerging technologies
+- eligibility: It is open to students from every discipline
+- format: hybrid by design: the first two rounds are fully online
+- cost: is free to enter
+- deadline: Thursday 28 January 2027
+- availability: Registration is open now
+
 ## Отклоненные и проблемные материалы
 
 - 0f7ec6a7b8 · error · Источник: HTTP 403 · https://ifdesign.com/en/if-design-student-award
-- 96c72c8f26 · error · Ошибка сети: ConnectError · https://cidea-union.com/2027-call-for-entries/
+- 96c72c8f26 · rejected · ИИ-верификация: ["В черновике неверно указана информация об оплате: конкурс платный для всех участников (включая студентов, начиная со второй работы), также предусмотрен дополн · https://cidea-union.com/2027-call-for-entries/
 - c29b435a0e · rejected · ИИ-верификация: ["В черновике указано, что категория Digital-2-AI Eco-Design открыта только для резидентов Польши, однако в источнике не указано ограничение по резидентству для · https://playsustain.pl/en/events/designers-play-sustain-2027/
 - 024ec6ed05 · error · Источник: HTTP 403 · https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open
 - 8b00a08b04 · rejected · Слишком длинный фрагмент подтверждения: format · https://stripe.com/careers/listing/product-design-intern/8332683
@@ -285,3 +342,9 @@ COMPETITION
 - ceadbbe420 · error · Gemini: HTTP 503 · https://claymire.org/competitions/10-cubic-meter-challenge/
 - 7ccd03afd4 · rejected · Нерелевантно: Конкурс завершен: дедлайн подачи работ был 15 августа 2025 года, результаты объявлены в сентябре 2025 года. · https://claymire.org/competitions/a-healing-space/
 - dbc969f163 · error · Gemini: HTTP 503 · https://claymire.org/competitions/designing-the-stall/
+- 6a1fcb2f18 · rejected · ИИ-верификация: ['В черновике указано, что стипендии доступны студентам первого курса магистратуры, однако в источнике для всех трех видов стипендий (TDC, Ade Hogue, Beatrice W · https://tdc.org/scholarship/
+- 59f7d527e1 · rejected · ИИ-верификация: ['В черновике указано, что участниками могут быть индивидуальные участники или команды до 30 лет включительно, однако источник уточняет, что для команд требован · https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/
+- 1891bf7a11 · rejected · ИИ-верификация: ['Дедлайн для участников указан неверно: основной дедлайн для сдачи работы на официальный сайт GGJ — 2027-01-31 17:00 GMT, а не 18:00 GMT.'] · https://itch.io/jam/dtj-ggj-2027
+- be00f7db36 · rejected · Не найдено точное подтверждение: summary · https://itch.io/jam/iguwinterjam2027
+- bb1dcf563e · rejected · ИИ-верификация: ['Неверно указан дедлайн: в черновике 2027-01-10, однако в источнике указано, что джем проходит с 1 по 16 января, а дедлайн подачи работ 10 января, при этом гол · https://itch.io/jam/gamevision-20271-
+- 08adf8bc9a · rejected · Не найдено точное подтверждение: format · https://segd.org/awards/global-design-award-categories/

@@ -1510,5 +1510,445 @@
     "id": "dbc969f163",
     "source": "https://claymire.org/competitions/designing-the-stall/",
     "detail": "Gemini: HTTP 503"
+  },
+  {
+    "time": "2026-12-24T15:59:01+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://www.commarts.com/competitions",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-24T15:59:01+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://globalgamejam.org/news",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:59:01+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://cidea-union.com/",
+    "detail": "Новых ссылок: 0"
+  },
+  {
+    "time": "2026-12-24T15:59:02+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T15:59:02+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://claymire.org/competitions/",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-24T15:59:02+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true",
+    "detail": "Новых вакансий: 0"
+  },
+  {
+    "time": "2026-12-24T15:59:02+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "6a1fcb2f18",
+    "source": "https://tdc.org/scholarship/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T15:59:02+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "6a1fcb2f18",
+    "source": "https://tdc.org/scholarship/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:19+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "6a1fcb2f18",
+    "source": "https://tdc.org/scholarship/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:19+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "6a1fcb2f18",
+    "source": "https://tdc.org/scholarship/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:35+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "6a1fcb2f18",
+    "source": "https://tdc.org/scholarship/",
+    "detail": "ИИ-верификация: ['В черновике указано, что стипендии доступны студентам первого курса магистратуры, однако в источнике для всех трех видов стипендий (TDC, Ade Hogue, Beatrice W"
+  },
+  {
+    "time": "2026-12-24T16:00:37+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "59f7d527e1",
+    "source": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:39+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "59f7d527e1",
+    "source": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:41+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "59f7d527e1",
+    "source": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:41+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "59f7d527e1",
+    "source": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:44+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "59f7d527e1",
+    "source": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "detail": "ИИ-верификация: ['В черновике указано, что участниками могут быть индивидуальные участники или команды до 30 лет включительно, однако источник уточняет, что для команд требован"
+  },
+  {
+    "time": "2026-12-24T16:00:46+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "ff6f77f754",
+    "source": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:46+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "ff6f77f754",
+    "source": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:47+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "ff6f77f754",
+    "source": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:47+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "ff6f77f754",
+    "source": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:53+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "ff6f77f754",
+    "source": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:55+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "6cd0293b10",
+    "source": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:55+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "6cd0293b10",
+    "source": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:56+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "6cd0293b10",
+    "source": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:00:56+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "6cd0293b10",
+    "source": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:14+00:00",
+    "stage": "verification",
+    "status": "ready",
+    "id": "6cd0293b10",
+    "source": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:16+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "1891bf7a11",
+    "source": "https://itch.io/jam/dtj-ggj-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:16+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "1891bf7a11",
+    "source": "https://itch.io/jam/dtj-ggj-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:18+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "1891bf7a11",
+    "source": "https://itch.io/jam/dtj-ggj-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:18+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "1891bf7a11",
+    "source": "https://itch.io/jam/dtj-ggj-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:21+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "1891bf7a11",
+    "source": "https://itch.io/jam/dtj-ggj-2027",
+    "detail": "ИИ-верификация: ['Дедлайн для участников указан неверно: основной дедлайн для сдачи работы на официальный сайт GGJ — 2027-01-31 17:00 GMT, а не 18:00 GMT.']"
+  },
+  {
+    "time": "2026-12-24T16:02:23+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "be00f7db36",
+    "source": "https://itch.io/jam/iguwinterjam2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:23+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "be00f7db36",
+    "source": "https://itch.io/jam/iguwinterjam2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:25+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "be00f7db36",
+    "source": "https://itch.io/jam/iguwinterjam2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:25+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "be00f7db36",
+    "source": "https://itch.io/jam/iguwinterjam2027",
+    "detail": "Не найдено точное подтверждение: summary"
+  },
+  {
+    "time": "2026-12-24T16:02:27+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "bb1dcf563e",
+    "source": "https://itch.io/jam/gamevision-20271-",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:27+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "bb1dcf563e",
+    "source": "https://itch.io/jam/gamevision-20271-",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:28+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "bb1dcf563e",
+    "source": "https://itch.io/jam/gamevision-20271-",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:28+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "bb1dcf563e",
+    "source": "https://itch.io/jam/gamevision-20271-",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:31+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "bb1dcf563e",
+    "source": "https://itch.io/jam/gamevision-20271-",
+    "detail": "ИИ-верификация: ['Неверно указан дедлайн: в черновике 2027-01-10, однако в источнике указано, что джем проходит с 1 по 16 января, а дедлайн подачи работ 10 января, при этом гол"
+  },
+  {
+    "time": "2026-12-24T16:02:33+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "08adf8bc9a",
+    "source": "https://segd.org/awards/global-design-award-categories/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:02:33+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "08adf8bc9a",
+    "source": "https://segd.org/awards/global-design-award-categories/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:01+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "08adf8bc9a",
+    "source": "https://segd.org/awards/global-design-award-categories/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:01+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "08adf8bc9a",
+    "source": "https://segd.org/awards/global-design-award-categories/",
+    "detail": "Не найдено точное подтверждение: format"
+  },
+  {
+    "time": "2026-12-24T16:04:03+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:03+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T16:04:05+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:05+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:13+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:13+00:00",
+    "stage": "validation",
+    "status": "ok",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:16+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "96c72c8f26",
+    "source": "https://cidea-union.com/2027-call-for-entries/",
+    "detail": "ИИ-верификация: [\"В черновике неверно указана информация об оплате: конкурс платный для всех участников (включая студентов, начиная со второй работы), также предусмотрен дополн"
+  },
+  {
+    "time": "2026-12-24T16:04:18+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:18+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-24T16:04:20+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-24T16:04:21+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": "Переадресация на другой домен"
   }
 ]

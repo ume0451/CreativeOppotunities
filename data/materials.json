@@ -5,8 +5,8 @@
     "url": "https://ifdesign.com/en/if-design-student-award",
     "discovery": "seed",
     "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:19+00:00",
+    "attempts": 4,
+    "checked_at": "2026-12-24T16:04:03+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -119,12 +119,12 @@
     "name": "C-IDEA Design Award",
     "url": "https://cidea-union.com/2027-call-for-entries/",
     "discovery": "seed",
-    "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:21+00:00",
+    "status": "rejected",
+    "attempts": 4,
+    "checked_at": "2026-12-24T16:04:05+00:00",
     "source_hash": "22c41ae2ae5b89dafff137f491909b9feb629a7975ed4d840ce4a6683701bb68",
     "source_final_url": "https://cidea-union.com/2027-call-for-entries/",
-    "reason": "Ошибка сети: ConnectError"
+    "reason": "ИИ-верификация: [\"В черновике неверно указана информация об оплате: конкурс платный для всех участников (включая студентов, начиная со второй работы), также предусмотрен дополн"
   },
   {
     "id": "6d21cbdabf",
@@ -214,8 +214,8 @@
     "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
     "discovery": "seed",
     "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:39+00:00",
+    "attempts": 4,
+    "checked_at": "2026-12-24T16:04:18+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -271,8 +271,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
     "discovery": "seed",
     "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:41+00:00",
+    "attempts": 4,
+    "checked_at": "2026-12-24T16:04:20+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -553,5 +553,147 @@
     "source_hash": "85a5e36f83387dfcffb914d84f286151b5e0ebd6763ad4a1c471205a56f8aaac",
     "source_final_url": "https://claymire.org/competitions/designing-the-stall/",
     "reason": "Gemini: HTTP 503"
+  },
+  {
+    "id": "6a1fcb2f18",
+    "name": "Type Directors Club",
+    "url": "https://tdc.org/scholarship/",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:59:02+00:00",
+    "source_hash": "0740baa2e7b278add898911a616a413660a56a32144f62893904ba2c5340e02e",
+    "source_final_url": "https://tdc.org/scholarship/",
+    "reason": "ИИ-верификация: ['В черновике указано, что стипендии доступны студентам первого курса магистратуры, однако в источнике для всех трех видов стипендий (TDC, Ade Hogue, Beatrice W"
+  },
+  {
+    "id": "59f7d527e1",
+    "name": "Zlin Design Week",
+    "url": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:00:37+00:00",
+    "source_hash": "b47358af700ff40a32eb459d5bcc93d7da5c822e8966dce62ea2cd8c90e82e71",
+    "source_final_url": "https://zlindesignweek.com/2027/en/best-in-design-en/competition-schedule/",
+    "reason": "ИИ-верификация: ['В черновике указано, что участниками могут быть индивидуальные участники или команды до 30 лет включительно, однако источник уточняет, что для команд требован"
+  },
+  {
+    "id": "ff6f77f754",
+    "name": "Figma Careers",
+    "url": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "discovery": "seed",
+    "status": "ready",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:00:53+00:00",
+    "source_hash": "9911c79b6bee65bd49869fc5098493261d2edc563b99cea1e0231e5cdc2f5dbd",
+    "source_final_url": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
+    "draft": {
+      "relevant": true,
+      "title": "Product Design Intern (2027) at Figma",
+      "category": "internship",
+      "summary": "Летняя стажировка для начинающих дизайнеров в Figma. Предстоит работать над реальными проектами, создавать прототипы и взаимодействовать с командой продукта.",
+      "eligibility": "Студенты или начинающие специалисты с навыками визуального дизайна и прототипирования.",
+      "format": "Сан-Франциско, США или Нью-Йорк, США (офисный формат)",
+      "cost": "46 USD в час",
+      "deadline": null,
+      "deadline_note": "Не указано в источнике",
+      "availability": "open",
+      "benefit": "Возможность поработать над продуктовыми задачами в крупной дизайн-компании и получить менторскую поддержку.",
+      "evidence": {
+        "title": "Product Design Intern (2027)",
+        "summary": "Own real impactful projects and take them from ideation to execution.",
+        "eligibility": "A demonstrated baseline in visual design and/or interaction design skills",
+        "format": "based out of our San Francisco or New York hub",
+        "cost": "Internship $46 - $46 USD",
+        "deadline": "",
+        "availability": "Apply"
+      }
+    },
+    "reason": "",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "6cd0293b10",
+    "name": "Siemens Design Challenge",
+    "url": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "discovery": "seed",
+    "status": "ready",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:02:14+00:00",
+    "source_hash": "d7e2962f98aaf8622435aff3930bb96bc89823c6c35fa837358844b16e809ff4",
+    "source_final_url": "https://blogs.sw.siemens.com/academic/the-2027-expedite-design-challenge-is-live-two-tracks-one-global-community/",
+    "draft": {
+      "relevant": true,
+      "title": "2027 Expedite Design Challenge",
+      "category": "competition",
+      "summary": "Международный конкурс для студентов, предлагающий разработать устойчивые продукты или процессы с использованием новых технологий. Участники могут выбрать командный трек по проектированию или индивидуальный трек по развитию навыков.",
+      "eligibility": "Студенты любых дисциплин со всего мира",
+      "format": "Гибридный формат: онлайн-этапы и финалы, очные визиты для победителей",
+      "cost": "Бесплатно",
+      "deadline": "2027-01-28",
+      "deadline_note": "12:00 noon EST / 6:00 pm CET для первого раунда командного трека",
+      "availability": "open",
+      "benefit": "Участие дает возможность получить доступ к профессиональному ПО, менторству от экспертов Siemens и пополнить портфолио реальным кейсом.",
+      "evidence": {
+        "title": "The 2027 Expedite Design Challenge Is Live",
+        "summary": "Siemens is challenging students worldwide to use design, emerging technologies",
+        "eligibility": "It is open to students from every discipline",
+        "format": "hybrid by design: the first two rounds are fully online",
+        "cost": "is free to enter",
+        "deadline": "Thursday 28 January 2027",
+        "availability": "Registration is open now"
+      }
+    },
+    "reason": "",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "1891bf7a11",
+    "name": "Devs That Jam",
+    "url": "https://itch.io/jam/dtj-ggj-2027",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:02:16+00:00",
+    "source_hash": "4396ca7045428d7cc79653820441c9d21362d1824b8f78858cc59b21429297d1",
+    "source_final_url": "https://itch.io/jam/dtj-ggj-2027",
+    "reason": "ИИ-верификация: ['Дедлайн для участников указан неверно: основной дедлайн для сдачи работы на официальный сайт GGJ — 2027-01-31 17:00 GMT, а не 18:00 GMT.']"
+  },
+  {
+    "id": "be00f7db36",
+    "name": "Indie Game Utopia",
+    "url": "https://itch.io/jam/iguwinterjam2027",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:02:23+00:00",
+    "source_hash": "ae4a3eec59775765dd06a0ca71acc99b96d3f671fba973754489937d41d71ac8",
+    "source_final_url": "https://itch.io/jam/iguwinterjam2027",
+    "reason": "Не найдено точное подтверждение: summary"
+  },
+  {
+    "id": "bb1dcf563e",
+    "name": "GameVision",
+    "url": "https://itch.io/jam/gamevision-20271-",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:02:27+00:00",
+    "source_hash": "5f4468e80686bb86f31076c9c59987846bf970e2d0fbdefcf471a83d19dbee28",
+    "source_final_url": "https://itch.io/jam/gamevision-20271-",
+    "reason": "ИИ-верификация: ['Неверно указан дедлайн: в черновике 2027-01-10, однако в источнике указано, что джем проходит с 1 по 16 января, а дедлайн подачи работ 10 января, при этом гол"
+  },
+  {
+    "id": "08adf8bc9a",
+    "name": "SEGD Global Design Awards",
+    "url": "https://segd.org/awards/global-design-award-categories/",
+    "discovery": "seed",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T16:02:33+00:00",
+    "source_hash": "590656856201c77e0442c6e70b3b1de758457c869f373a970e5a42ebb4b13392",
+    "source_final_url": "https://segd.org/awards/global-design-award-categories/",
+    "reason": "Не найдено точное подтверждение: format"
   }
 ]
