@@ -508,9 +508,9 @@
     "name": "Communication Arts",
     "url": "https://www.commarts.com/competition/2027-design",
     "discovery": "index",
-    "status": "ready",
+    "status": "publishing",
     "attempts": 1,
-    "checked_at": "2026-12-24T15:45:13+00:00",
+    "checked_at": "2026-12-24T16:21:30+00:00",
     "source_hash": "089cbd99a27037e417f17a359aa7f3b6236c03ce8fe7c169f9a017e80098d768",
     "source_final_url": "https://www.commarts.com/competition/2027-design",
     "draft": {
@@ -542,7 +542,8 @@
       "stage": "assistant_review",
       "notes": "Добавлены правила для студенческих работ, запрет text-to-image и срок поздней подачи.",
       "approval": "awaiting_human_editor"
-    }
+    },
+    "approved_at": "2026-12-24T16:21:30+00:00"
   },
   {
     "id": "f6fc3308b4",

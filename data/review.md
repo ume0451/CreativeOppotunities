@@ -1,39 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:21:27+00:00
+Обновлено: 2026-12-24T16:21:30+00:00
 
-Готово к модерации: 3. Опубликовано: 8. Отбраковано: 17.
+Готово к модерации: 2. Опубликовано: 8. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## de412726e3 · 2027 Design Competition
-
-Источник: https://www.commarts.com/competition/2027-design
-
-COMPETITION
-2027 Design Competition
-
-Ежегодный конкурс графического дизайна Communication Arts с отдельной категорией студенческих работ. Изображения, сгенерированные ИИ из текста, не допускаются.
-
-Кому: Проекты, впервые опубликованные, выпущенные или показанные с мая 2026 по май 2027 года. В студенческой категории принимаются работы, созданные для учебных заданий.
-Формат: Международный, онлайн-подача через систему конкурса.
-Стоимость / оплата: Платно; тарифы зависят от категории (см. PDF на сайте). Поздняя регистрация — дополнительно 10 USD за заявку.
-Дедлайн: 2027-05-07 · 7 мая 2027, полночь по Pacific Time; поздняя подача с доплатой до 21 мая.
-Статус: Прием открыт
-
-Для портфолио: Работы победителей публикуются в печатном и цифровом ежегоднике Communication Arts.
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://www.commarts.com/competition/2027-design
-
-**Короткие фрагменты подтверждения:**
-- title: 2027 Design Competition
-- summary: Enter the most prestigious competition for creativity in graphic design
-- eligibility: Any design project printed, published or aired for the first time
-- format: All competition entries are processed through our online competition system
-- cost: For a list of fees, please download the category PDF
-- deadline: May 07, 2027
-- availability: Enter Now
 
 ## ff6f77f754 · Product Design Intern (2027) at Figma
 
@@ -107,6 +78,7 @@ COMPETITION
 - 4a59bb1c06 · error · Слишком большой документ · https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf
 - f812e24767 · rejected · Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года. · https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96
 - a02e3020be · error · Gemini: HTTP 503 · https://www.commarts.com/competition/2027-photography
+- de412726e3 · publishing ·  · https://www.commarts.com/competition/2027-design
 - f6fc3308b4 · rejected · Слишком длинный фрагмент подтверждения: eligibility · https://www.commarts.com/competition/2027-advertising
 - bc56c52b3a · rejected · ИИ-верификация: ['В черновике указан дедлайн 2027-09-10, однако в источнике четко указано, что после этой даты прием работ продолжается еще две недели (до 2027-09-24) с уплатой · https://www.commarts.com/competition/2028-typography
 - a998ddab22 · rejected · Нерелевантно: Дедлайн конкурса прошел 23 октября 2026 года, прием заявок закрыт. · https://www.commarts.com/competition/2027-interactive
