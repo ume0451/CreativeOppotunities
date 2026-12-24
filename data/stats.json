@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:21:42+00:00",
+  "updated_at": "2026-12-24T16:21:46+00:00",
   "materials": 38,
   "by_status": {
     "error": 10,
@@ -13,7 +13,7 @@
     "pipeline:error": 38,
     "fetch:ok": 44,
     "check:ok": 1,
-    "audience:ok": 1,
+    "audience:ok": 2,
     "AI:draft": 24,
     "validation:ok": 18,
     "verification:ready": 11,
