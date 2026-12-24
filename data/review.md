@@ -1,8 +1,8 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:21:30+00:00
+Обновлено: 2026-12-24T16:21:32+00:00
 
-Готово к модерации: 2. Опубликовано: 8. Отбраковано: 17.
+Готово к модерации: 2. Опубликовано: 9. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
 
@@ -78,7 +78,6 @@ COMPETITION
 - 4a59bb1c06 · error · Слишком большой документ · https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf
 - f812e24767 · rejected · Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года. · https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96
 - a02e3020be · error · Gemini: HTTP 503 · https://www.commarts.com/competition/2027-photography
-- de412726e3 · publishing ·  · https://www.commarts.com/competition/2027-design
 - f6fc3308b4 · rejected · Слишком длинный фрагмент подтверждения: eligibility · https://www.commarts.com/competition/2027-advertising
 - bc56c52b3a · rejected · ИИ-верификация: ['В черновике указан дедлайн 2027-09-10, однако в источнике четко указано, что после этой даты прием работ продолжается еще две недели (до 2027-09-24) с уплатой · https://www.commarts.com/competition/2028-typography
 - a998ddab22 · rejected · Нерелевантно: Дедлайн конкурса прошел 23 октября 2026 года, прием заявок закрыт. · https://www.commarts.com/competition/2027-interactive
