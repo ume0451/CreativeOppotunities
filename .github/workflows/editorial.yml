@@ -1,0 +1,73 @@
+name: Creative Opportunities | Редакция
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'collect — собрать; publish — выпустить; reject — отклонить; check — проверить ключи; audience — аудитория'
+        type: choice
+        options: [collect, publish, reject, check, audience]
+        default: collect
+      ids:
+        description: 'ID через пробел/запятую; all — все проверенные редактором черновики'
+        required: false
+        type: string
+      limit:
+        description: 'Максимум новых источников за запуск'
+        required: false
+        default: '20'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: creative-opportunities-editorial
+  cancel-in-progress: false
+
+jobs:
+  editorial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: '@CreativeOp'
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      EDITOR_ACTION: ${{ inputs.action || 'collect' }}
+      EDITOR_IDS: ${{ inputs.ids || '' }}
+      EDITOR_LIMIT: ${{ inputs.limit || '20' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run pipeline tests
+        run: python -m unittest discover -s tests -v
+      - name: Configure Git for publication checkpoints
+        run: |
+          git config user.name "creative-opportunities[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run editorial workflow
+        run: python pipeline.py
+      - name: Persist editorial database
+        if: always()
+        run: |
+          git config user.name "creative-opportunities[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update editorial queue and audit log"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Upload statistics and review queue
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-report
+          path: data/
+          retention-days: 30
