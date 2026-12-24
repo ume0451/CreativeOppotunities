@@ -429,7 +429,7 @@
     "name": "DBEW Award",
     "url": "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 1,
     "checked_at": "2026-12-24T16:21:25+00:00",
     "source_hash": "805ea901a2521a896f383bd04f053993510fd5962259abe7a95710ccd6fa7189",
@@ -464,7 +464,10 @@
       "notes": "Исправлено условие получения наград, добавлены ограничения для работ и правила декларирования ИИ.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:25+00:00"
+    "approved_at": "2026-12-24T16:21:25+00:00",
+    "published_at": "2026-12-24T16:21:27+00:00",
+    "telegram_message_id": 18,
+    "telegram_url": "https://t.me/CreativeOp/18"
   },
   {
     "id": "4a59bb1c06",
