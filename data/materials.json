@@ -673,9 +673,9 @@
     "name": "Figma Careers",
     "url": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
     "discovery": "seed",
-    "status": "ready",
+    "status": "publishing",
     "attempts": 1,
-    "checked_at": "2026-12-24T16:00:53+00:00",
+    "checked_at": "2026-12-24T16:21:35+00:00",
     "source_hash": "9911c79b6bee65bd49869fc5098493261d2edc563b99cea1e0231e5cdc2f5dbd",
     "source_final_url": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
     "draft": {
@@ -707,7 +707,8 @@
       "stage": "assistant_review",
       "notes": "Подтверждена почасовая ставка, уточнены требования к портфолио, очное начало работы и компенсации.",
       "approval": "awaiting_human_editor"
-    }
+    },
+    "approved_at": "2026-12-24T16:21:35+00:00"
   },
   {
     "id": "6cd0293b10",
