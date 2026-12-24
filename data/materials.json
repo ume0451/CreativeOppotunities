@@ -5,8 +5,8 @@
     "url": "https://ifdesign.com/en/if-design-student-award",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:29:38+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:19+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -120,8 +120,8 @@
     "url": "https://cidea-union.com/2027-call-for-entries/",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:31:39+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:21+00:00",
     "source_hash": "22c41ae2ae5b89dafff137f491909b9feb629a7975ed4d840ce4a6683701bb68",
     "source_final_url": "https://cidea-union.com/2027-call-for-entries/",
     "reason": "Ошибка сети: ConnectError"
@@ -214,8 +214,8 @@
     "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:33:47+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:39+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -271,8 +271,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:34:35+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:41+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -340,8 +340,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:35:10+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:43+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -350,8 +350,8 @@
     "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:35:12+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-24T15:42:45+00:00",
     "reason": "Источник: HTTP 429"
   },
   {
@@ -395,8 +395,8 @@
     "url": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
     "discovery": "seed",
     "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:35:22+00:00",
+    "attempts": 2,
+    "checked_at": "2026-12-24T15:42:47+00:00",
     "reason": "Слишком большой документ"
   },
   {
@@ -410,5 +410,148 @@
     "source_hash": "54e397f8bbe812bd991aef7094aefe739795254315e422e876a011df90cc9534",
     "source_final_url": "https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96",
     "reason": "Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года."
+  },
+  {
+    "id": "a02e3020be",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2027-photography",
+    "discovery": "index",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:42:50+00:00",
+    "source_hash": "d611a5f1b5dbd93accd14c4c4ad3be1dfd1376f1026f9c3764e9fd1fdb1e8f0b",
+    "source_final_url": "https://www.commarts.com/competition/2027-photography",
+    "reason": "Gemini: HTTP 503"
+  },
+  {
+    "id": "de412726e3",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2027-design",
+    "discovery": "index",
+    "status": "ready",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:45:13+00:00",
+    "source_hash": "089cbd99a27037e417f17a359aa7f3b6236c03ce8fe7c169f9a017e80098d768",
+    "source_final_url": "https://www.commarts.com/competition/2027-design",
+    "draft": {
+      "relevant": true,
+      "title": "2027 Design Competition",
+      "category": "competition",
+      "summary": "Ежегодный международный конкурс графического дизайна от Communication Arts. Участникам предлагается подать реализованные проекты, включая студенческие работы, для оценки профессиональным жюри.",
+      "eligibility": "Любые дизайн-проекты, опубликованные или вышедшие в эфир с мая 2026 по май 2027 года; есть отдельная категория для студенческих работ.",
+      "format": "Международный, онлайн-подача через систему конкурса.",
+      "cost": "Не указано в источнике (требуется загрузка PDF с тарифами)",
+      "deadline": "2027-05-07",
+      "deadline_note": "Midnight (Pacific Time), May 7, 2027",
+      "availability": "open",
+      "benefit": "Победа в конкурсе обеспечивает публикацию работы в печатном и цифровом изданиях Communication Arts, что дает значительную профессиональную видимость.",
+      "evidence": {
+        "title": "2027 Design Competition",
+        "summary": "Enter the most prestigious competition for creativity in graphic design",
+        "eligibility": "Any design project printed, published or aired for the first time",
+        "format": "All competition entries are processed through our online competition system",
+        "cost": "For a list of fees, please download the category PDF",
+        "deadline": "May 07, 2027",
+        "availability": "Enter Now"
+      }
+    },
+    "reason": "",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
+    "id": "f6fc3308b4",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2027-advertising",
+    "discovery": "index",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:45:15+00:00",
+    "source_hash": "80aa3f9218027b2d5c7b4a5e3bb86b8148f7bac90dd5fb176c25b0cb01f4af4e",
+    "source_final_url": "https://www.commarts.com/competition/2027-advertising",
+    "reason": "Слишком длинный фрагмент подтверждения: eligibility"
+  },
+  {
+    "id": "bc56c52b3a",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2028-typography",
+    "discovery": "index",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:45:33+00:00",
+    "source_hash": "c48fa029fa6185034430bebc0276e9ad284392a31bdfdcf5dea4198ef1d0ddc3",
+    "source_final_url": "https://www.commarts.com/competition/2028-typography",
+    "reason": "ИИ-верификация: ['В черновике указан дедлайн 2027-09-10, однако в источнике четко указано, что после этой даты прием работ продолжается еще две недели (до 2027-09-24) с уплатой"
+  },
+  {
+    "id": "a998ddab22",
+    "name": "Communication Arts",
+    "url": "https://www.commarts.com/competition/2027-interactive",
+    "discovery": "index",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:46:11+00:00",
+    "source_hash": "1d8119e17cf23c5f8aac44d8eb7966fef928596b41b94c05ce552c40d568165e",
+    "source_final_url": "https://www.commarts.com/competition/2027-interactive",
+    "reason": "Нерелевантно: Дедлайн конкурса прошел 23 октября 2026 года, прием заявок закрыт."
+  },
+  {
+    "id": "0343e7d1fc",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/design-charrette/",
+    "discovery": "index",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:46:15+00:00",
+    "source_hash": "1fb971f3237891db57bdbceaece69f2e53896a5dc263ad3a392c6436cbc35221",
+    "source_final_url": "https://claymire.org/competitions/design-charrette/",
+    "reason": "Нерелевантно: Дедлайн конкурса прошел 16 мая 2026 года, мероприятие завершено."
+  },
+  {
+    "id": "fc896755be",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "discovery": "index",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:46:19+00:00",
+    "source_hash": "68684c49023346c6a296f2e5ca100fb4b0a8acdee17070dc3a17ae74c3078def",
+    "source_final_url": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "reason": "Gemini: ошибка сети"
+  },
+  {
+    "id": "ceadbbe420",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "discovery": "index",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:48:17+00:00",
+    "source_hash": "3a1acb39c576ab13084e343b77c8fd0eb557caed3a57a8559cb9edb19b8d2941",
+    "source_final_url": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "reason": "Gemini: HTTP 503"
+  },
+  {
+    "id": "7ccd03afd4",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/a-healing-space/",
+    "discovery": "index",
+    "status": "rejected",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:49:04+00:00",
+    "source_hash": "1b915410ef0f509daf9004e9feb0121c7aea0cb276f892e98b457464e9012ed6",
+    "source_final_url": "https://claymire.org/competitions/a-healing-space/",
+    "reason": "Нерелевантно: Конкурс завершен: дедлайн подачи работ был 15 августа 2025 года, результаты объявлены в сентябре 2025 года."
+  },
+  {
+    "id": "dbc969f163",
+    "name": "CLAYMIRE",
+    "url": "https://claymire.org/competitions/designing-the-stall/",
+    "discovery": "index",
+    "status": "error",
+    "attempts": 1,
+    "checked_at": "2026-12-24T15:50:37+00:00",
+    "source_hash": "85a5e36f83387dfcffb914d84f286151b5e0ebd6763ad4a1c471205a56f8aaac",
+    "source_final_url": "https://claymire.org/competitions/designing-the-stall/",
+    "reason": "Gemini: HTTP 503"
   }
 ]

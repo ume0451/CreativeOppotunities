@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T15:35:30+00:00",
-  "materials": 20,
+  "updated_at": "2026-12-24T15:51:20+00:00",
+  "materials": 30,
   "by_status": {
-    "error": 7,
-    "ready": 8,
-    "rejected": 5
+    "error": 11,
+    "ready": 9,
+    "rejected": 10
   },
   "events": {
-    "discovery:ok": 7,
-    "discovery:error": 5,
-    "fetch:started": 37,
-    "pipeline:error": 24,
-    "fetch:ok": 25,
+    "discovery:ok": 10,
+    "discovery:error": 8,
+    "fetch:started": 54,
+    "pipeline:error": 35,
+    "fetch:ok": 35,
     "check:ok": 1,
     "audience:ok": 1,
-    "AI:draft": 12,
-    "validation:ok": 9,
-    "verification:ready": 8,
-    "filter:rejected": 5
+    "AI:draft": 15,
+    "validation:ok": 11,
+    "verification:ready": 9,
+    "filter:rejected": 10
   },
-  "drafts_created": 12,
+  "drafts_created": 15,
   "published": 0,
-  "rejected": 5,
-  "pending_review": 8,
+  "rejected": 10,
+  "pending_review": 9,
   "published_links": []
 }

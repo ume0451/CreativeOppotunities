@@ -133,3 +133,58 @@
 2026-12-24T15:35:25+00:00,fetch,started,f812e24767,https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96,
 2026-12-24T15:35:26+00:00,fetch,ok,f812e24767,https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96,
 2026-12-24T15:35:28+00:00,filter,rejected,f812e24767,https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96,Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года.
+2026-12-24T15:42:02+00:00,discovery,ok,,https://www.commarts.com/competitions,Новых ссылок: 5
+2026-12-24T15:42:02+00:00,discovery,error,,https://globalgamejam.org/news,Источник: HTTP 403
+2026-12-24T15:42:19+00:00,discovery,error,,https://cidea-union.com/,Ошибка сети: ConnectError
+2026-12-24T15:42:19+00:00,discovery,error,,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-24T15:42:19+00:00,discovery,ok,,https://claymire.org/competitions/,Новых ссылок: 5
+2026-12-24T15:42:19+00:00,discovery,ok,,https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true,Новых вакансий: 0
+2026-12-24T15:42:19+00:00,fetch,started,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,
+2026-12-24T15:42:19+00:00,pipeline,error,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-24T15:42:21+00:00,fetch,started,96c72c8f26,https://cidea-union.com/2027-call-for-entries/,
+2026-12-24T15:42:37+00:00,pipeline,error,96c72c8f26,https://cidea-union.com/2027-call-for-entries/,Ошибка сети: ConnectError
+2026-12-24T15:42:39+00:00,fetch,started,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,
+2026-12-24T15:42:39+00:00,pipeline,error,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,Источник: HTTP 403
+2026-12-24T15:42:41+00:00,fetch,started,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,
+2026-12-24T15:42:41+00:00,pipeline,error,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,Переадресация на другой домен
+2026-12-24T15:42:43+00:00,fetch,started,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,
+2026-12-24T15:42:43+00:00,pipeline,error,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,Переадресация на другой домен
+2026-12-24T15:42:45+00:00,fetch,started,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,
+2026-12-24T15:42:45+00:00,pipeline,error,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,Источник: HTTP 429
+2026-12-24T15:42:47+00:00,fetch,started,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,
+2026-12-24T15:42:48+00:00,pipeline,error,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,Слишком большой документ
+2026-12-24T15:42:50+00:00,fetch,started,a02e3020be,https://www.commarts.com/competition/2027-photography,
+2026-12-24T15:42:50+00:00,fetch,ok,a02e3020be,https://www.commarts.com/competition/2027-photography,
+2026-12-24T15:44:26+00:00,pipeline,error,a02e3020be,https://www.commarts.com/competition/2027-photography,Gemini: HTTP 503
+2026-12-24T15:44:28+00:00,fetch,started,de412726e3,https://www.commarts.com/competition/2027-design,
+2026-12-24T15:44:28+00:00,fetch,ok,de412726e3,https://www.commarts.com/competition/2027-design,
+2026-12-24T15:44:42+00:00,AI,draft,de412726e3,https://www.commarts.com/competition/2027-design,
+2026-12-24T15:44:42+00:00,validation,ok,de412726e3,https://www.commarts.com/competition/2027-design,
+2026-12-24T15:45:13+00:00,verification,ready,de412726e3,https://www.commarts.com/competition/2027-design,
+2026-12-24T15:45:15+00:00,fetch,started,f6fc3308b4,https://www.commarts.com/competition/2027-advertising,
+2026-12-24T15:45:16+00:00,fetch,ok,f6fc3308b4,https://www.commarts.com/competition/2027-advertising,
+2026-12-24T15:45:31+00:00,AI,draft,f6fc3308b4,https://www.commarts.com/competition/2027-advertising,
+2026-12-24T15:45:31+00:00,filter,rejected,f6fc3308b4,https://www.commarts.com/competition/2027-advertising,Слишком длинный фрагмент подтверждения: eligibility
+2026-12-24T15:45:33+00:00,fetch,started,bc56c52b3a,https://www.commarts.com/competition/2028-typography,
+2026-12-24T15:45:33+00:00,fetch,ok,bc56c52b3a,https://www.commarts.com/competition/2028-typography,
+2026-12-24T15:45:49+00:00,AI,draft,bc56c52b3a,https://www.commarts.com/competition/2028-typography,
+2026-12-24T15:45:49+00:00,validation,ok,bc56c52b3a,https://www.commarts.com/competition/2028-typography,
+2026-12-24T15:46:09+00:00,filter,rejected,bc56c52b3a,https://www.commarts.com/competition/2028-typography,"ИИ-верификация: ['В черновике указан дедлайн 2027-09-10, однако в источнике четко указано, что после этой даты прием работ продолжается еще две недели (до 2027-09-24) с уплатой"
+2026-12-24T15:46:11+00:00,fetch,started,a998ddab22,https://www.commarts.com/competition/2027-interactive,
+2026-12-24T15:46:12+00:00,fetch,ok,a998ddab22,https://www.commarts.com/competition/2027-interactive,
+2026-12-24T15:46:13+00:00,filter,rejected,a998ddab22,https://www.commarts.com/competition/2027-interactive,"Нерелевантно: Дедлайн конкурса прошел 23 октября 2026 года, прием заявок закрыт."
+2026-12-24T15:46:15+00:00,fetch,started,0343e7d1fc,https://claymire.org/competitions/design-charrette/,
+2026-12-24T15:46:15+00:00,fetch,ok,0343e7d1fc,https://claymire.org/competitions/design-charrette/,
+2026-12-24T15:46:17+00:00,filter,rejected,0343e7d1fc,https://claymire.org/competitions/design-charrette/,"Нерелевантно: Дедлайн конкурса прошел 16 мая 2026 года, мероприятие завершено."
+2026-12-24T15:46:19+00:00,fetch,started,fc896755be,https://claymire.org/competitions/stories-on-three-wheels/,
+2026-12-24T15:46:19+00:00,fetch,ok,fc896755be,https://claymire.org/competitions/stories-on-three-wheels/,
+2026-12-24T15:48:15+00:00,pipeline,error,fc896755be,https://claymire.org/competitions/stories-on-three-wheels/,Gemini: ошибка сети
+2026-12-24T15:48:17+00:00,fetch,started,ceadbbe420,https://claymire.org/competitions/10-cubic-meter-challenge/,
+2026-12-24T15:48:17+00:00,fetch,ok,ceadbbe420,https://claymire.org/competitions/10-cubic-meter-challenge/,
+2026-12-24T15:49:02+00:00,pipeline,error,ceadbbe420,https://claymire.org/competitions/10-cubic-meter-challenge/,Gemini: HTTP 503
+2026-12-24T15:49:04+00:00,fetch,started,7ccd03afd4,https://claymire.org/competitions/a-healing-space/,
+2026-12-24T15:49:04+00:00,fetch,ok,7ccd03afd4,https://claymire.org/competitions/a-healing-space/,
+2026-12-24T15:50:35+00:00,filter,rejected,7ccd03afd4,https://claymire.org/competitions/a-healing-space/,"Нерелевантно: Конкурс завершен: дедлайн подачи работ был 15 августа 2025 года, результаты объявлены в сентябре 2025 года."
+2026-12-24T15:50:37+00:00,fetch,started,dbc969f163,https://claymire.org/competitions/designing-the-stall/,
+2026-12-24T15:50:37+00:00,fetch,ok,dbc969f163,https://claymire.org/competitions/designing-the-stall/,
+2026-12-24T15:51:18+00:00,pipeline,error,dbc969f163,https://claymire.org/competitions/designing-the-stall/,Gemini: HTTP 503

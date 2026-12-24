@@ -1,8 +1,8 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T15:35:30+00:00
+Обновлено: 2026-12-24T15:51:20+00:00
 
-Готово к модерации: 8. Опубликовано: 0. Отбраковано: 5.
+Готово к модерации: 9. Опубликовано: 0. Отбраковано: 10.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
 
@@ -233,6 +233,35 @@ DBEW Award 2027
 - deadline: February 14, 2027 (Sun) 23:59, KST
 - availability: Submission period December 1, 2026 (Tue) 00:00 ‒ February 14, 2027
 
+## de412726e3 · 2027 Design Competition
+
+Источник: https://www.commarts.com/competition/2027-design
+
+COMPETITION
+2027 Design Competition
+
+Ежегодный международный конкурс графического дизайна от Communication Arts. Участникам предлагается подать реализованные проекты, включая студенческие работы, для оценки профессиональным жюри.
+
+Кому: Любые дизайн-проекты, опубликованные или вышедшие в эфир с мая 2026 по май 2027 года; есть отдельная категория для студенческих работ.
+Формат: Международный, онлайн-подача через систему конкурса.
+Стоимость / оплата: Не указано в источнике (требуется загрузка PDF с тарифами)
+Дедлайн: 2027-05-07 · Midnight (Pacific Time), May 7, 2027
+Статус: Прием открыт
+
+Для портфолио: Победа в конкурсе обеспечивает публикацию работы в печатном и цифровом изданиях Communication Arts, что дает значительную профессиональную видимость.
+
+Проверено: 2026-12-24 · ИИ; ожидает редактора
+Первоисточник: https://www.commarts.com/competition/2027-design
+
+**Короткие фрагменты подтверждения:**
+- title: 2027 Design Competition
+- summary: Enter the most prestigious competition for creativity in graphic design
+- eligibility: Any design project printed, published or aired for the first time
+- format: All competition entries are processed through our online competition system
+- cost: For a list of fees, please download the category PDF
+- deadline: May 07, 2027
+- availability: Enter Now
+
 ## Отклоненные и проблемные материалы
 
 - 0f7ec6a7b8 · error · Источник: HTTP 403 · https://ifdesign.com/en/if-design-student-award
@@ -247,3 +276,12 @@ DBEW Award 2027
 - 9d205953a2 · error · Источник: HTTP 429 · https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162
 - 4a59bb1c06 · error · Слишком большой документ · https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf
 - f812e24767 · rejected · Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года. · https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96
+- a02e3020be · error · Gemini: HTTP 503 · https://www.commarts.com/competition/2027-photography
+- f6fc3308b4 · rejected · Слишком длинный фрагмент подтверждения: eligibility · https://www.commarts.com/competition/2027-advertising
+- bc56c52b3a · rejected · ИИ-верификация: ['В черновике указан дедлайн 2027-09-10, однако в источнике четко указано, что после этой даты прием работ продолжается еще две недели (до 2027-09-24) с уплатой · https://www.commarts.com/competition/2028-typography
+- a998ddab22 · rejected · Нерелевантно: Дедлайн конкурса прошел 23 октября 2026 года, прием заявок закрыт. · https://www.commarts.com/competition/2027-interactive
+- 0343e7d1fc · rejected · Нерелевантно: Дедлайн конкурса прошел 16 мая 2026 года, мероприятие завершено. · https://claymire.org/competitions/design-charrette/
+- fc896755be · error · Gemini: ошибка сети · https://claymire.org/competitions/stories-on-three-wheels/
+- ceadbbe420 · error · Gemini: HTTP 503 · https://claymire.org/competitions/10-cubic-meter-challenge/
+- 7ccd03afd4 · rejected · Нерелевантно: Конкурс завершен: дедлайн подачи работ был 15 августа 2025 года, результаты объявлены в сентябре 2025 года. · https://claymire.org/competitions/a-healing-space/
+- dbc969f163 · error · Gemini: HTTP 503 · https://claymire.org/competitions/designing-the-stall/
