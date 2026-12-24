@@ -1,39 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:21:14+00:00
+Обновлено: 2026-12-24T16:21:19+00:00
 
-Готово к модерации: 5. Опубликовано: 6. Отбраковано: 17.
+Готово к модерации: 4. Опубликовано: 6. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## 9d893acac1 · ArchDaily Student Project Awards 2027
-
-Источник: https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf
-
-COMPETITION
-ArchDaily Student Project Awards 2027
-
-Международный конкурс для студентов архитектурных и дизайнерских специальностей. Участникам предлагается разработать проект городского вмешательства, отвечающий на актуальные социальные или экологические вызовы.
-
-Кому: Студенты бакалавриата и магистратуры (1-6 курсы) с активной подпиской ArchDaily Campus. Не для PhD.
-Формат: Международный, онлайн-подача
-Стоимость / оплата: Требуется платная подписка ArchDaily Campus
-Дедлайн: 2027-01-31 · 31 января 2027, 23:59 CET
-Статус: Прием открыт
-
-Для портфолио: Три победивших проекта получат по 1500 USD. Для одного представителя каждой команды предусмотрена поездка в Милан для разработки прототипа в Dropcity (при соблюдении условий организатора).
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf
-
-**Короткие фрагменты подтверждения:**
-- title: ArchDaily Student Project Awards 2027
-- summary: invite students to translate an urban question into a tangible architectural proposition
-- eligibility: student currently enrolled in Years 1 to 6 of a higher-education programme
-- format: Projects must be submitted exclusively through the official online submission form
-- cost: An ArchDaily Campus subscription is required to submit
-- deadline: January 31, 2027
-- availability: Submissions Open
 
 ## 2b9dde4128 · DBEW Award 2027
 
@@ -160,6 +131,7 @@ COMPETITION
 - 35edbc012d · error · Переадресация на другой домен · https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design
 - 3aa028fffc · rejected · Не найдено точное подтверждение: summary · https://job-boards.greenhouse.io/addepar1/jobs/8927595002
 - e1222fce0f · rejected · Слишком длинный фрагмент подтверждения: summary · https://www.saicdesignchallenge.com/opportunities
+- 9d893acac1 · publishing ·  · https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf
 - 4ee4e8cee2 · error · Переадресация на другой домен · https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027
 - 9d205953a2 · error · Источник: HTTP 429 · https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162
 - 4a59bb1c06 · error · Слишком большой документ · https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf
