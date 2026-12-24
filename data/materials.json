@@ -161,7 +161,7 @@
     "name": "Galeria Miejska Arsenał",
     "url": "https://arsenal.art.pl/en/event/the-15th-international-poznan-graphic-arts-biennale-2027-replay/",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 2,
     "checked_at": "2026-12-24T16:21:01+00:00",
     "source_hash": "f40c733f658a835ad8a80fb917efef181a799992f0976c6b51c7563ef00773bc",
@@ -196,7 +196,10 @@
       "notes": "Уточнена физическая отправка оригиналов на втором этапе и условия выставления.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:01+00:00"
+    "approved_at": "2026-12-24T16:21:01+00:00",
+    "published_at": "2026-12-24T16:21:03+00:00",
+    "telegram_message_id": 14,
+    "telegram_url": "https://t.me/CreativeOp/14"
   },
   {
     "id": "d4873c706d",
