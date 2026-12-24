@@ -59,7 +59,7 @@
     "name": "CLAYMIRE",
     "url": "https://claymire.org/competitions/object/",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 2,
     "checked_at": "2026-12-24T16:20:50+00:00",
     "source_hash": "569a701c55e1deeee5bc9c27b017fb5dfb8f12974e81c5a5f54da01449558aba",
@@ -94,7 +94,10 @@
       "notes": "Уточнены требования к работе и доступ к воркшопам только для зарегистрированных участников.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:20:50+00:00"
+    "approved_at": "2026-12-24T16:20:50+00:00",
+    "published_at": "2026-12-24T16:20:52+00:00",
+    "telegram_message_id": 12,
+    "telegram_url": "https://t.me/CreativeOp/12"
   },
   {
     "id": "b84cfe739c",
