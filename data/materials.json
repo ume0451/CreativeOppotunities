@@ -673,7 +673,7 @@
     "name": "Figma Careers",
     "url": "https://job-boards.greenhouse.io/figma/jobs/6180005004",
     "discovery": "seed",
-    "status": "publishing",
+    "status": "published",
     "attempts": 1,
     "checked_at": "2026-12-24T16:21:35+00:00",
     "source_hash": "9911c79b6bee65bd49869fc5098493261d2edc563b99cea1e0231e5cdc2f5dbd",
@@ -708,7 +708,10 @@
       "notes": "Подтверждена почасовая ставка, уточнены требования к портфолио, очное начало работы и компенсации.",
       "approval": "awaiting_human_editor"
     },
-    "approved_at": "2026-12-24T16:21:35+00:00"
+    "approved_at": "2026-12-24T16:21:35+00:00",
+    "published_at": "2026-12-24T16:21:37+00:00",
+    "telegram_message_id": 20,
+    "telegram_url": "https://t.me/CreativeOp/20"
   },
   {
     "id": "6cd0293b10",
