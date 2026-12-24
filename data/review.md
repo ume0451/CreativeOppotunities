@@ -1,39 +1,10 @@
 # Очередь редактора
 
-Обновлено: 2026-12-24T16:21:20+00:00
+Обновлено: 2026-12-24T16:21:25+00:00
 
-Готово к модерации: 4. Опубликовано: 7. Отбраковано: 17.
+Готово к модерации: 3. Опубликовано: 7. Отбраковано: 17.
 
 Откройте первоисточник, проверьте все условия. Затем Actions → Run workflow → publish → введите ID одобренных материалов через запятую. Укажите all только после проверки всех черновиков.
-
-## 2b9dde4128 · DBEW Award 2027
-
-Источник: https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf
-
-COMPETITION
-DBEW Award 2027
-
-Международный студенческий конкурс дизайна, учитывающий результат и процесс разработки. Принимаются проекты в пяти направлениях, в том числе пространственный, визуальный и продуктовый дизайн. Использование генеративного ИИ необходимо декларировать.
-
-Кому: Студенты дизайн-направлений и выпускники, завершившие обучение не ранее 1 декабря 2024 года. Нужен преподаватель-руководитель. Работа должна быть завершена не ранее этой даты и не должна ранее побеждать в другом конкурсе.
-Формат: Международный, онлайн-подача
-Стоимость / оплата: 30 USD за каждую заявку
-Дедлайн: 2027-02-14 · 14 февраля 2027, 23:59 KST (UTC+9)
-Статус: Прием открыт
-
-Для портфолио: Можно представить учебный проект международному жюри. Денежные награды и выставка в Сеуле предусмотрены для победителей.
-
-Проверено: 2026-12-24 · ИИ; ожидает редактора
-Первоисточник: https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf
-
-**Короткие фрагменты подтверждения:**
-- title: DBEW Award 2027
-- summary: international student design award that looks at work from design education together with its process
-- eligibility: Undergraduate and graduate students in design- related programs worldwide
-- format: online review by ﬁeld
-- cost: USD 30 per entry
-- deadline: February 14, 2027 (Sun) 23:59, KST
-- availability: Submission period December 1, 2026 (Tue) 00:00 ‒ February 14, 2027
 
 ## de412726e3 · 2027 Design Competition
 
@@ -133,6 +104,7 @@ COMPETITION
 - e1222fce0f · rejected · Слишком длинный фрагмент подтверждения: summary · https://www.saicdesignchallenge.com/opportunities
 - 4ee4e8cee2 · error · Переадресация на другой домен · https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027
 - 9d205953a2 · error · Источник: HTTP 429 · https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162
+- 2b9dde4128 · publishing ·  · https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf
 - 4a59bb1c06 · error · Слишком большой документ · https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf
 - f812e24767 · rejected · Нерелевантно: Дедлайн подачи заявок 15 декабря 2026 года прошел на момент проверки 24 декабря 2026 года. · https://zx.cnyisai.cn/event_notice_download.php?download=1&event_id=96
 - a02e3020be · error · Gemini: HTTP 503 · https://www.commarts.com/competition/2027-photography
