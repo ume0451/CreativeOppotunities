@@ -1,0 +1,195 @@
+name: Creative Opportunities | Изображения
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Номера постов Telegram или ID материалов через запятую; all — все опубликованные'
+        type: string
+        required: true
+        default: 'all'
+  workflow_run:
+    workflows: ['Creative Opportunities | Редакция']
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: creative-opportunities-visuals
+  cancel-in-progress: false
+
+jobs:
+  source-previews:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      VISUAL_IDS: ${{ inputs.ids || 'all' }}
+      VISUAL_EVENT: ${{ github.event_name }}
+      EDITORIAL_RUN_STARTED: ${{ github.event.workflow_run.run_started_at || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Enable source previews on published posts
+        run: |
+          python - <<'PYTHON'
+          """Non-destructive link-preview pass for Creative Opportunities."""
+          import json
+          import os
+          import re
+          import sys
+          import time
+          from datetime import datetime
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          import httpx
+          import pipeline as p
+
+          # The original evidence URLs are PDFs. Use the organizer's verified HTML page
+          # for its native preview; keep the original evidence link in the post.
+          OVERRIDES = {
+              "https://assets.adsttc.com/campus-award/docs/student-project-award-2027-brief.pdf":
+                  "https://www.archdaily.com/campus/awards/2027",
+              "https://www.dbewaward.com/media/pages/about-dbew-award/download/7b01c05402-1796034942/dbew-award-2027-guideline-eng.pdf":
+                  "https://www.dbewaward.com/",
+          }
+          CHAT = "@CreativeOp"
+          START = "https://t.me/CreativeOp/"
+
+          def preview_url(item):
+              source = p.canonical(item["url"])
+              url = OVERRIDES.get(source, source)
+              if not urlsplit(url).hostname or urlsplit(url).scheme != "https":
+                  raise ValueError("Invalid source URL")
+              return url
+
+          def select(materials, ids, run_started=""):
+              published = [
+                  x for x in materials
+                  if x.get("status") == "published"
+                  and type(x.get("telegram_message_id")) is int
+                  and x["telegram_message_id"] > 0
+                  and x.get("telegram_url") == START + str(x["telegram_message_id"])
+              ]
+              if run_started:
+                  start = datetime.fromisoformat(run_started.replace("Z", "+00:00"))
+                  selected = [
+                      x for x in published if x.get("published_at")
+                      and datetime.fromisoformat(x["published_at"].replace("Z", "+00:00")) >= start
+                  ]
+              else:
+                  keys = set(re.split(r"[\s,;]+", ids.strip()))
+                  if keys == {"all"}:
+                      selected = published
+                  else:
+                      if not ids.strip():
+                          raise ValueError("Specify IDs or all.")
+                      found = set()
+                      selected = []
+                      for x in published:
+                          matched = keys & {str(x["telegram_message_id"]), x.get("id", "")}
+                          if matched:
+                              selected.append(x)
+                              found.update(matched)
+                      if keys - found:
+                          raise ValueError("Unknown or unpublished IDs: " + ", ".join(sorted(keys - found)))
+              if len({x["telegram_message_id"] for x in selected}) != len(selected):
+                  raise ValueError("Duplicate Telegram message IDs; check database.")
+              return sorted(selected, key=lambda x: x["telegram_message_id"])
+
+          def edit_preview(client, token, item):
+              message_id = item["telegram_message_id"]
+              # Reuse the current editorial formatter. No text shortening and no re-send.
+              message = p.format_post(item)
+              payload = {
+                  "chat_id": CHAT,
+                  "message_id": message_id,
+                  "text": message,
+                  "parse_mode": "HTML",
+                  "link_preview_options": {
+                      "is_disabled": False,
+                      "url": preview_url(item),
+                      "prefer_large_media": True,
+                      "show_above_text": True,
+                  },
+              }
+              for attempt in range(2):
+                  try:
+                      resp = client.post("https://api.telegram.org/bot" + token + "/editMessageText", json=payload)
+                      data = resp.json()
+                  except (httpx.RequestError, ValueError):
+                      return "error: network or invalid API response"
+                  if resp.status_code == 200 and data.get("ok") is True:
+                      result = data.get("result")
+                      if isinstance(result, dict) and result.get("message_id") != message_id:
+                          return "error: unexpected message ID"
+                      return "preview requested"
+                  if resp.status_code == 400 and "message is not modified" in str(data.get("description", "")).lower():
+                      return "already configured"
+                  if resp.status_code == 429 and attempt == 0:
+                      try:
+                          delay = int(data.get("parameters", {}).get("retry_after", 2))
+                      except (TypeError, ValueError):
+                          delay = 2
+                      if delay <= 60:
+                          time.sleep(max(delay, 1))
+                          continue
+                  # Do not log request URL, token or full server response.
+                  return f"error: Telegram HTTP {resp.status_code}"
+              return "error: retry limit"
+
+          def main():
+              token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+              if not token:
+                  print("TELEGRAM_BOT_TOKEN is missing.")
+                  return 1
+              try:
+                  materials = json.loads((p.DATA / "materials.json").read_text(encoding="utf-8"))
+                  run_started = os.environ.get("EDITORIAL_RUN_STARTED", "")
+                  if os.environ.get("VISUAL_EVENT") == "workflow_run" and not run_started:
+                      raise ValueError("Missing editorial run timestamp")
+                  chosen = select(materials, os.environ.get("VISUAL_IDS", "all"), run_started)
+              except (ValueError, KeyError, TypeError, OSError) as exc:
+                  print("Cannot select published posts:", type(exc).__name__)
+                  return 1
+              counts = {"preview requested": 0, "already configured": 0, "error": 0}
+              rows = []
+              with httpx.Client(timeout=30, follow_redirects=False) as client:
+                  for i, item in enumerate(chosen):
+                      mid = item["telegram_message_id"]
+                      try:
+                          status = edit_preview(client, token, item)
+                      except Exception:
+                          status = "error: invalid stored draft"
+                      counts[status if status in counts else "error"] += 1
+                      rows.append(f"| {mid} | {status} |")
+                      print(f"{mid}: {status}", flush=True)
+                      if i + 1 < len(chosen):
+                          time.sleep(1.2)
+              summary = (
+                  "# Creative Opportunities — source previews\n\n"
+                  f"- Selected: {len(chosen)}\n"
+                  f"- Preview requested: {counts['preview requested']}\n"
+                  f"- Already configured: {counts['already configured']}\n"
+                  f"- Errors: {counts['error']}\n\n"
+                  "The API confirms preview settings, not whether an image is actually displayed. "
+                  "Check the Telegram channel visually. No posts or database records were created or deleted.\n\n"
+                  "| Telegram post ID | API outcome |\n|---|---|\n" + "\n".join(rows) + "\n"
+              )
+              print(summary)
+              if os.getenv("GITHUB_STEP_SUMMARY"):
+                  Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text(summary, encoding="utf-8")
+              return int(counts["error"] > 0)
+
+          if __name__ == "__main__":
+              sys.exit(main())
+          PYTHON
