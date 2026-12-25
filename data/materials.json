@@ -5,8 +5,8 @@
     "url": "https://ifdesign.com/en/if-design-student-award",
     "discovery": "seed",
     "status": "error",
-    "attempts": 4,
-    "checked_at": "2026-12-24T16:04:03+00:00",
+    "attempts": 5,
+    "checked_at": "2026-12-25T09:06:29+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -264,8 +264,8 @@
     "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
     "discovery": "seed",
     "status": "error",
-    "attempts": 4,
-    "checked_at": "2026-12-24T16:04:18+00:00",
+    "attempts": 5,
+    "checked_at": "2026-12-25T09:06:31+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -331,8 +331,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
     "discovery": "seed",
     "status": "error",
-    "attempts": 4,
-    "checked_at": "2026-12-24T16:04:20+00:00",
+    "attempts": 5,
+    "checked_at": "2026-12-25T09:06:33+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -410,8 +410,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
     "discovery": "seed",
     "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:43+00:00",
+    "attempts": 4,
+    "checked_at": "2026-12-25T09:06:35+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -420,8 +420,8 @@
     "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
     "discovery": "seed",
     "status": "error",
-    "attempts": 3,
-    "checked_at": "2026-12-24T15:42:45+00:00",
+    "attempts": 4,
+    "checked_at": "2026-12-25T09:06:38+00:00",
     "reason": "Источник: HTTP 429"
   },
   {
@@ -475,8 +475,8 @@
     "url": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
     "discovery": "seed",
     "status": "error",
-    "attempts": 2,
-    "checked_at": "2026-12-24T15:42:47+00:00",
+    "attempts": 3,
+    "checked_at": "2026-12-25T09:06:40+00:00",
     "reason": "Слишком большой документ"
   },
   {
@@ -496,12 +496,12 @@
     "name": "Communication Arts",
     "url": "https://www.commarts.com/competition/2027-photography",
     "discovery": "index",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:42:50+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-25T09:06:42+00:00",
     "source_hash": "d611a5f1b5dbd93accd14c4c4ad3be1dfd1376f1026f9c3764e9fd1fdb1e8f0b",
     "source_final_url": "https://www.commarts.com/competition/2027-photography",
-    "reason": "Gemini: HTTP 503"
+    "reason": "Не найдено точное подтверждение: cost"
   },
   {
     "id": "de412726e3",
@@ -601,24 +601,24 @@
     "name": "CLAYMIRE",
     "url": "https://claymire.org/competitions/stories-on-three-wheels/",
     "discovery": "index",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:46:19+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-25T09:07:21+00:00",
     "source_hash": "68684c49023346c6a296f2e5ca100fb4b0a8acdee17070dc3a17ae74c3078def",
     "source_final_url": "https://claymire.org/competitions/stories-on-three-wheels/",
-    "reason": "Gemini: ошибка сети"
+    "reason": "Дедлайн прошел"
   },
   {
     "id": "ceadbbe420",
     "name": "CLAYMIRE",
     "url": "https://claymire.org/competitions/10-cubic-meter-challenge/",
     "discovery": "index",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:48:17+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-25T09:07:24+00:00",
     "source_hash": "3a1acb39c576ab13084e343b77c8fd0eb557caed3a57a8559cb9edb19b8d2941",
     "source_final_url": "https://claymire.org/competitions/10-cubic-meter-challenge/",
-    "reason": "Gemini: HTTP 503"
+    "reason": "Дедлайн прошел"
   },
   {
     "id": "7ccd03afd4",
@@ -637,12 +637,12 @@
     "name": "CLAYMIRE",
     "url": "https://claymire.org/competitions/designing-the-stall/",
     "discovery": "index",
-    "status": "error",
-    "attempts": 1,
-    "checked_at": "2026-12-24T15:50:37+00:00",
+    "status": "rejected",
+    "attempts": 2,
+    "checked_at": "2026-12-25T09:07:28+00:00",
     "source_hash": "85a5e36f83387dfcffb914d84f286151b5e0ebd6763ad4a1c471205a56f8aaac",
     "source_final_url": "https://claymire.org/competitions/designing-the-stall/",
-    "reason": "Gemini: HTTP 503"
+    "reason": "Нерелевантно: Конкурс завершен: дедлайн подачи заявок был 7 марта 2025 года, а церемония награждения и выставка прошли в марте 2025 года."
   },
   {
     "id": "6a1fcb2f18",

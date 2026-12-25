@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-25T09:00:29+00:00",
+  "updated_at": "2026-12-25T09:07:30+00:00",
   "materials": 38,
   "by_status": {
-    "error": 10,
+    "error": 6,
     "published": 11,
-    "rejected": 17
+    "rejected": 21
   },
   "events": {
-    "discovery:ok": 14,
-    "discovery:error": 10,
-    "fetch:started": 66,
-    "pipeline:error": 38,
-    "fetch:ok": 44,
+    "discovery:ok": 17,
+    "discovery:error": 13,
+    "fetch:started": 76,
+    "pipeline:error": 44,
+    "fetch:ok": 48,
     "check:ok": 1,
     "audience:ok": 2,
-    "AI:draft": 24,
+    "AI:draft": 27,
     "validation:ok": 18,
     "verification:ready": 11,
-    "filter:rejected": 17,
+    "filter:rejected": 21,
     "moderation:approved": 11,
     "publish:published": 11,
     "run:error": 1
   },
-  "drafts_created": 24,
+  "drafts_created": 27,
   "published": 11,
-  "rejected": 17,
+  "rejected": 21,
   "pending_review": 0,
   "published_links": [
     "https://t.me/CreativeOp/11",

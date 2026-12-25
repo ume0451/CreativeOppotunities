@@ -2142,5 +2142,269 @@
     "id": "",
     "source": "",
     "detail": "Укажите ID после ручной проверки черновиков"
+  },
+  {
+    "time": "2026-12-25T09:06:12+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://www.commarts.com/competitions",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-25T09:06:12+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://globalgamejam.org/news",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-25T09:06:28+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://cidea-union.com/",
+    "detail": "Ошибка сети: ConnectError"
+  },
+  {
+    "time": "2026-12-25T09:06:28+00:00",
+    "stage": "discovery",
+    "status": "error",
+    "id": "",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-25T09:06:29+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://claymire.org/competitions/",
+    "detail": "Новых ссылок: 5"
+  },
+  {
+    "time": "2026-12-25T09:06:29+00:00",
+    "stage": "discovery",
+    "status": "ok",
+    "id": "",
+    "source": "https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true",
+    "detail": "Новых вакансий: 0"
+  },
+  {
+    "time": "2026-12-25T09:06:29+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:29+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "0f7ec6a7b8",
+    "source": "https://ifdesign.com/en/if-design-student-award",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-25T09:06:31+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:31+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "024ec6ed05",
+    "source": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
+    "detail": "Источник: HTTP 403"
+  },
+  {
+    "time": "2026-12-25T09:06:33+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:33+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "35edbc012d",
+    "source": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
+    "detail": "Переадресация на другой домен"
+  },
+  {
+    "time": "2026-12-25T09:06:35+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "4ee4e8cee2",
+    "source": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:36+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "4ee4e8cee2",
+    "source": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
+    "detail": "Переадресация на другой домен"
+  },
+  {
+    "time": "2026-12-25T09:06:38+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "9d205953a2",
+    "source": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:38+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "9d205953a2",
+    "source": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
+    "detail": "Источник: HTTP 429"
+  },
+  {
+    "time": "2026-12-25T09:06:40+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "4a59bb1c06",
+    "source": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:40+00:00",
+    "stage": "pipeline",
+    "status": "error",
+    "id": "4a59bb1c06",
+    "source": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
+    "detail": "Слишком большой документ"
+  },
+  {
+    "time": "2026-12-25T09:06:42+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "a02e3020be",
+    "source": "https://www.commarts.com/competition/2027-photography",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:06:43+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "a02e3020be",
+    "source": "https://www.commarts.com/competition/2027-photography",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:19+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "a02e3020be",
+    "source": "https://www.commarts.com/competition/2027-photography",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:19+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "a02e3020be",
+    "source": "https://www.commarts.com/competition/2027-photography",
+    "detail": "Не найдено точное подтверждение: cost"
+  },
+  {
+    "time": "2026-12-25T09:07:21+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "fc896755be",
+    "source": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:21+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "fc896755be",
+    "source": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:22+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "fc896755be",
+    "source": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:22+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "fc896755be",
+    "source": "https://claymire.org/competitions/stories-on-three-wheels/",
+    "detail": "Дедлайн прошел"
+  },
+  {
+    "time": "2026-12-25T09:07:24+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "ceadbbe420",
+    "source": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:24+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "ceadbbe420",
+    "source": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:26+00:00",
+    "stage": "AI",
+    "status": "draft",
+    "id": "ceadbbe420",
+    "source": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:26+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "ceadbbe420",
+    "source": "https://claymire.org/competitions/10-cubic-meter-challenge/",
+    "detail": "Дедлайн прошел"
+  },
+  {
+    "time": "2026-12-25T09:07:28+00:00",
+    "stage": "fetch",
+    "status": "started",
+    "id": "dbc969f163",
+    "source": "https://claymire.org/competitions/designing-the-stall/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:28+00:00",
+    "stage": "fetch",
+    "status": "ok",
+    "id": "dbc969f163",
+    "source": "https://claymire.org/competitions/designing-the-stall/",
+    "detail": ""
+  },
+  {
+    "time": "2026-12-25T09:07:28+00:00",
+    "stage": "filter",
+    "status": "rejected",
+    "id": "dbc969f163",
+    "source": "https://claymire.org/competitions/designing-the-stall/",
+    "detail": "Нерелевантно: Конкурс завершен: дедлайн подачи заявок был 7 марта 2025 года, а церемония награждения и выставка прошли в марте 2025 года."
   }
 ]
