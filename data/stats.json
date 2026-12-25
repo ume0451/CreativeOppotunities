@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:21:46+00:00",
+  "updated_at": "2026-12-25T09:00:29+00:00",
   "materials": 38,
   "by_status": {
     "error": 10,
@@ -19,7 +19,8 @@
     "verification:ready": 11,
     "filter:rejected": 17,
     "moderation:approved": 11,
-    "publish:published": 11
+    "publish:published": 11,
+    "run:error": 1
   },
   "drafts_created": 24,
   "published": 11,
