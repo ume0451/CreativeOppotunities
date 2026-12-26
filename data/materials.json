@@ -5,8 +5,8 @@
     "url": "https://ifdesign.com/en/if-design-student-award",
     "discovery": "seed",
     "status": "error",
-    "attempts": 6,
-    "checked_at": "2026-12-25T13:40:05+00:00",
+    "attempts": 7,
+    "checked_at": "2026-12-26T12:55:51+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -264,8 +264,8 @@
     "url": "https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open",
     "discovery": "seed",
     "status": "error",
-    "attempts": 6,
-    "checked_at": "2026-12-25T13:40:07+00:00",
+    "attempts": 7,
+    "checked_at": "2026-12-26T12:55:53+00:00",
     "reason": "Источник: HTTP 403"
   },
   {
@@ -331,8 +331,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design",
     "discovery": "seed",
     "status": "error",
-    "attempts": 6,
-    "checked_at": "2026-12-25T13:40:09+00:00",
+    "attempts": 7,
+    "checked_at": "2026-12-26T12:55:55+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -410,8 +410,8 @@
     "url": "https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027",
     "discovery": "seed",
     "status": "error",
-    "attempts": 5,
-    "checked_at": "2026-12-25T13:40:11+00:00",
+    "attempts": 6,
+    "checked_at": "2026-12-26T12:55:57+00:00",
     "reason": "Переадресация на другой домен"
   },
   {
@@ -420,8 +420,8 @@
     "url": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162",
     "discovery": "seed",
     "status": "error",
-    "attempts": 5,
-    "checked_at": "2026-12-25T13:40:14+00:00",
+    "attempts": 6,
+    "checked_at": "2026-12-26T12:55:59+00:00",
     "reason": "Источник: HTTP 429"
   },
   {
@@ -475,8 +475,8 @@
     "url": "https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf",
     "discovery": "seed",
     "status": "error",
-    "attempts": 4,
-    "checked_at": "2026-12-25T13:40:16+00:00",
+    "attempts": 5,
+    "checked_at": "2026-12-26T12:56:02+00:00",
     "reason": "Слишком большой документ"
   },
   {

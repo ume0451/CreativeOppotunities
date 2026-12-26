@@ -318,3 +318,21 @@
 2026-12-25T13:40:14+00:00,pipeline,error,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,Источник: HTTP 429
 2026-12-25T13:40:16+00:00,fetch,started,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,
 2026-12-25T13:40:16+00:00,pipeline,error,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,Слишком большой документ
+2026-12-26T12:55:49+00:00,discovery,ok,,https://www.commarts.com/competitions,Новых ссылок: 5
+2026-12-26T12:55:49+00:00,discovery,error,,https://globalgamejam.org/news,Источник: HTTP 403
+2026-12-26T12:55:50+00:00,discovery,ok,,https://cidea-union.com/,Новых ссылок: 0
+2026-12-26T12:55:50+00:00,discovery,error,,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-26T12:55:50+00:00,discovery,ok,,https://claymire.org/competitions/,Новых ссылок: 5
+2026-12-26T12:55:51+00:00,discovery,ok,,https://boards-api.greenhouse.io/v1/boards/addepar1/jobs?content=true,Новых вакансий: 0
+2026-12-26T12:55:51+00:00,fetch,started,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,
+2026-12-26T12:55:51+00:00,pipeline,error,0f7ec6a7b8,https://ifdesign.com/en/if-design-student-award,Источник: HTTP 403
+2026-12-26T12:55:53+00:00,fetch,started,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,
+2026-12-26T12:55:53+00:00,pipeline,error,024ec6ed05,https://globalgamejam.org/news/global-game-jam-2027-jammer-registration-now-open,Источник: HTTP 403
+2026-12-26T12:55:55+00:00,fetch,started,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,
+2026-12-26T12:55:55+00:00,pipeline,error,35edbc012d,https://www.amazon.jobs/en/jobs/10582414/ux-design-intern-luxembourg-interaction-design,Переадресация на другой домен
+2026-12-26T12:55:57+00:00,fetch,started,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,
+2026-12-26T12:55:57+00:00,pipeline,error,4ee4e8cee2,https://www.amazon.jobs/en/jobs/10592766/ux-designer-intern-summer-2027,Переадресация на другой домен
+2026-12-26T12:55:59+00:00,fetch,started,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,
+2026-12-26T12:56:00+00:00,pipeline,error,9d205953a2,https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/brussels/internship---design---digital-product---as-of-february-2027_r00358162,Источник: HTTP 429
+2026-12-26T12:56:02+00:00,fetch,started,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,
+2026-12-26T12:56:02+00:00,pipeline,error,4a59bb1c06,https://bicebebolivia.com/wp-content/uploads/2026/12/POSTER_CALL_BICeBe2027.pdf,Слишком большой документ
