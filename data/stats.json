@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:14:09+00:00",
+  "updated_at": "2026-12-31T14:26:54+00:00",
   "materials": 38,
   "by_status": {
     "error": 6,
@@ -7,10 +7,10 @@
     "rejected": 21
   },
   "events": {
-    "discovery:ok": 40,
-    "discovery:error": 26,
-    "fetch:started": 112,
-    "pipeline:error": 80,
+    "discovery:ok": 44,
+    "discovery:error": 28,
+    "fetch:started": 118,
+    "pipeline:error": 86,
     "fetch:ok": 48,
     "check:ok": 1,
     "audience:ok": 2,
